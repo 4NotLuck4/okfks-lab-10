@@ -1,0 +1,95 @@
+Browser tab: 612933605, Title: "VirusTotal - Search - https://www.virustotal.com/", URL: "https://www.virustotal.com/gui/search?query=https%3A%2F%2Fwww.virustotal.com%2F".
+1 AXWebArea VirusTotal - Search - https://www.virustotal.com/, URL: virustotal.com/gui/search?query=https%3A%2F%2Fwww.virustotal.com%2F
+	2 container
+		3 button (collapsed) Description: Открытый бот-помощник, Secondary Actions: Expand
+			4 image
+			5 image
+	6 container view-container
+		7 container
+			8 link Description: Закрыть сообщение, Value: virustotal.com/gui/#
+			9 container
+				10 link Description: Главная, Value: virustotal.com/gui/home
+				11 container
+					12 button Поиск
+						13 image
+					14 text field (settable) Value: https://www.virustotal.com/, ID: searchInput
+				15 button Загрузить файл
+					16 image
+				17 button (collapsed) Description: Уведомления, Secondary Actions: Expand
+					18 image
+					19 text Непрочитанные уведомления
+				20 button Связаться со службой поддержки
+					21 image
+				22 link Description: Войти, Value: virustotal.com/sign-in
+				23 link Description: Зарегистрироваться, Value: virustotal.com/gui/join-us
+		24 container
+			25 image
+			26 heading Элемент не найден, Value: 3
+				27 text Элемент не найден
+			28 text Страница, которую вы ищете, является закрытой и в данный момент недоступна.
+			29 text Если у вас возникнут какие-либо вопросы, пожалуйста, свяжитесь 
+			30 link Description: с нами, Value: virustotal.com/gui/contact-us
+			31 text  .
+			32 link Description: Попробуйте новый поиск, Value: virustotal.com/gui/home/search
+		33 container main-footer
+			34 container
+				35 heading Наш продукт, Value: 2
+					36 link Description: Наш продукт, Value: docs.virustotal.com/docs/how-it-works, ID: virustotal-virustotal-footer
+				37 content list
+					38 link Description: VirusTotal AI, Value: ai.virustotal.com/, ID: ai-virustotal-footer
+					39 link Description: Свяжитесь с нами, Value: virustotal.com/gui/contact-us, ID: contact-us-virustotal-footer
+					40 link Description: Получить поддержку, Value: virustotal.com/gui/contact-us/technical-support, ID: get-support-virustotal-footer
+					41 link Description: Как это работает, Value: docs.virustotal.com/docs/how-it-works, ID: how-it-works-virustotal-footer
+					42 container
+						43 link Description: Условия использования, Value: cloud.google.com/terms, ID: tos-virustotal-footer
+						44 text  | 
+						45 link Description: Политика конфиденциальности, Value: cloud.google.com/terms/secops/privacy-notice, ID: privacy-policy-virustotal-footer
+					46 container
+						47 link Description: Блог, Value: blog.virustotal.com/, ID: blog-virustotal-footer
+						48 text  | 
+						49 link Description: Релизы, Value: releases.virustotal.com/, ID: releases-virustotal-footer
+			50 container
+				51 heading Сообщество, Value: 2
+					52 link Description: Сообщество, Value: docs.virustotal.com/docs/community, ID: community-community-footer
+				53 content list
+					54 link Description: Присоединиться к сообществу, Value: virustotal.com/gui/join-us, ID: join-community-community-footer
+					55 link Description: Голосуйте и оставляйте комментарии, Value: docs.virustotal.com/docs/comments, ID: vote-and-comment-community-footer
+					56 link Description: Авторы, Value: docs.virustotal.com/docs/contributors, ID: contributors-community-footer
+					57 link Description: Лучшие пользователи, Value: virustotal.com/gui/top-users, ID: top-users-community-footer
+					58 link Description: Обсуждения сообщества, Value: virustotal.com/gui/community-buzz, ID: community-buzz-community-footer
+			59 container
+				60 heading Инструменты, Value: 2
+					61 link Description: Инструменты, Value: docs.virustotal.com/docs/tools-overview, ID: tools-tools-footer
+				62 content list
+					63 link Description: API-скрипты, Value: docs.virustotal.com/docs/api-scripts-and-client-libraries, ID: api-scripts-tools-footer
+					64 link Description: ЯРА, Value: docs.virustotal.com/docs/whats-vthunting, ID: yara-tools-footer
+					65 link Description: Настольные приложения, Value: docs.virustotal.com/docs/desktop-apps, ID: desktop-apps-tools-footer
+					66 link Description: Расширения для браузера, Value: docs.virustotal.com/docs/browser-extensions, ID: browser-extensions-tools-footer
+					67 link Description: Мобильное приложение, Value: docs.virustotal.com/docs/mobile-apps, ID: mobile-app-tools-footer
+			68 container
+				69 heading Премиум-услуги, Value: 2
+					70 link Description: Премиум-услуги, Value: virustotal.com/gui/services-overview, ID: premium-services-premium-footer
+				71 content list
+					72 link Description: Получить демоверсию, Value: virustotal.com/gui/contact-us/premium-services, ID: get-a-demo-premium-footer
+					73 link Description: Интеллект, Value: virustotal.com/gui/intelligence-overview, ID: intelligence-premium-footer
+					74 link Description: Охота, Value: virustotal.com/gui/hunting-overview, ID: hunting-premium-footer
+					75 link Description: График, Value: virustotal.com/gui/graph-overview, ID: graph-premium-footer
+					76 container
+						77 link Description: API , Value: docs.virustotal.com/reference/overview, ID: api-premium-footer
+						78 link Description: v3, Value: docs.virustotal.com/reference/overview, ID: v3-premium-footer
+						79 text  | 
+						80 link Description: v2, Value: docs.virustotal.com/v2.0/reference/getting-started, ID: v2-premium-footer
+			81 container
+				82 heading Документация, Value: 2
+					83 link Description: Документация, Value: docs.virustotal.com/docs/, ID: documentation-documentation-free-footer
+				84 content list
+					85 link Description: Поиск, Value: docs.virustotal.com/docs/searching, ID: searching-documentation-free-footer
+					86 link Description: Отчеты, Value: docs.virustotal.com/docs/results-reports, ID: reports-documentation-free-footer
+					87 container
+						88 link Description: API , Value: docs.virustotal.com/reference/overview, ID: api-documentation-free-footer
+						89 link Description: v3, Value: docs.virustotal.com/reference/overview, ID: v3-documentation-free-footer
+						90 text  | 
+						91 link Description: v2, Value: docs.virustotal.com/v2.0/reference/getting-started, ID: v2-documentation-free-footer
+					92 link Description: Варианты использования, Value: virustotal.com/getstarted/, ID: use-cases-documentation-free-footer
+
+The focused UI element is 1 AXWebArea VirusTotal - Search - https://www.virustotal.com/, URL: virustotal.com/gui/search?query=https%3A%2F%2Fwww.virustotal.com%2F

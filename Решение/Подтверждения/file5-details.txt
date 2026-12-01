@@ -1,0 +1,171 @@
+Browser tab: 612933605, Title: "VirusTotal — Файл — c6fc1cb7a045dadcf3b23e9f9fc100d7f93997bf0e1d10ea5a9216bf5e11a4b4", URL: "https://www.virustotal.com/gui/file/c6fc1cb7a045dadcf3b23e9f9fc100d7f93997bf0e1d10ea5a9216bf5e11a4b4/details".
+The following is a diff from the previous accessibility tree with ~ and + representing changed and added elements, respectively. Removed elements are summarized by ID range.
+Removed element IDs: 25, 27, 29, 34, 40-44, 46, 54, 56-206
+~1 AXWebArea VirusTotal — Файл — c6fc1cb7a045dadcf3b23e9f9fc100d7f93997bf0e1d10ea5a9216bf5e11a4b4, URL: virustotal.com/gui/file/c6fc1cb7a045dadcf3b23e9f9fc100d7f93997bf0e1d10ea5a9216bf5e11a4b4/details
+~		3 button (collapsed) Description: Открытый бот-помощник, Secondary Actions: Expand
+~			8 link Description: Закрыть сообщение, Value: virustotal.com/gui/#
+~					12 button Поиск
+~				15 button Загрузить файл
+~				17 button (collapsed) Description: Уведомления, Secondary Actions: Expand
+~				20 button Связаться со службой поддержки
++			267 text 1
++				268 text /  60
++			269 text Рейтинг сообщества •
+~			30 button Проголосуйте за
+~			32 button Проголосовать против
++			270 text 1 из 60 поставщиков решений в области безопасности пометил этот файл как вредоносный.
+~			35 button Переанализировать, ID: reanalize
++				271 text Переанализировать
+~				37 button (collapsed) Аналогичный, Secondary Actions: Expand
++					272 text Аналогичный
+~				39 button (collapsed) Подробнее, Secondary Actions: Expand
++					273 text Подробнее
++			274 text c6fc1cb7a045dadcf3b23e9f9fc100d7f93997bf0e1d10ea5a9216bf5e11a4b4
++			275 text Phaser_3200MFP_W7.zip
++			276 text Размер
++			277 text 63,91 МБ
++			278 text Дата последнего анализа
+~			45 container Сб, 31 января 2026, 05:38:20 GMT+0300 (Москва, стандартное время)
++				279 text 9 месяцев назад
+~				50 tab (selectable, settable, boolean) ОБНАРУЖЕНИЕ, ID: report-tab-detection, Value: 0
+ОБНАРУЖЕНИЕ
+~				51 tab (selected, settable, boolean) ПОДРОБНОСТИ, Value: 1, ID: report-tab-details
++					280 text ПОДРОБНОСТИ
++				281 tab (selectable, settable, boolean) RELATIONS, Value: 0, ID: report-tab-relations
+~				52 tab (selectable, settable, boolean) СООБЩЕСТВО, ID: report-tab-community, Value: 0
+СООБЩЕСТВО
+~			53 link Description: Присоединяйтесь к нашему сообществу, Value: virustotal.com/gui/join-us
++			282 text  и получите доступ к дополнительной информации от сообщества и результатам краудсорсинговых проверок, а также ключ API для 
+~			55 link Description: автоматизации проверок., Value: docs.virustotal.com/reference/overview
++			283 container
++				284 text Основные свойства
++				285 button Description: Дополнительная информация, ID: info
++			286 container
++				287 text MD5 fdd4814d7fc90301cc1c2e09360cb2ee SHA-1 cdde38644e192f5b9d48cdb3b8866d1ce2da03f0 SHA-256 c6fc1cb7a045dadcf3b23e9f9fc100d7f93997bf0e1d10ea5a9216bf5e11a4b4 Вхаш 99d4e3f2c1e21591f31f9ed7cca09ba7 SSDEEP 1572864:tkPy2cGqAASOnVDtzRizVzxUSIxn3sKSS:jGqA7yxz8NI9sVS TLSH T170E7331822B16E52DA93B6F603570D3506AE89E5DCB0D7F13007B489C2DAFD42FD5A8B Тип файла ZIP
++				288 container
++					289 text сжатый zip
++				290 text Магия Для извлечения данных из ZIP-архива требуется как минимум версия 2.0, метод сжатия = deflate. TrID
++				291 link Description: GetRight Skin (77,7%), Value: virustotal.com/gui/
++				292 link Description: Архив, сжатый через ZIP (22,2%), Value: virustotal.com/gui/
++				293 text Размер файла 63,91 МБ (67009357 байт) Упаковщик F-PROT ZIP, встроенный, добавленный, SFX, MSLZ, UTF-8, Unicode, безымянный
++			294 container
++				295 text История
++				296 button Description: Дополнительная информация, ID: info
++			297 container
++				298 text Впервые замечен в дикой природе 2016-01-21 14:25:12 UTC Первая отправка 2016-01-21 14:29:53 UTC Последняя отправка 2026-09-25 15:53:23 UTC Последний анализ 2026-01-31 02:38:20 UTC Первое изменение содержимого 2006-12-14 10:31:56 Последние изменения содержимого 2009-10-23 17:12:10
++			299 container
++				300 button Description: Дополнительная информация, ID: info
++			301 content list
++				302 text Phaser_3200MFP_W7.zip
++				303 text gvaktnyz.exe
++				304 text 1349715
++			305 container
++				306 button Description: Дополнительная информация, ID: info
++			307 container
++				308 heading Предупреждения, Value: 4, ID: section-title
++					309 text Предупреждения
++				310 content list
++					311 container
++						312 image
++						313 text Содержит один или несколько исполняемых файлов Windows.
++				314 heading Метаданные Содержимого, Value: 4, ID: section-title
++					315 text Метаданные Содержимого
++				316 text Содержащиеся файлы
++				317 text 921
++				318 text Несжатый размер
++				319 text 116,73 МБ
++				320 text Самое раннее изменение контента
++				321 text 2006-12-14 10:31:56
++				322 text Последние изменения контента
++				323 text 2009-10-23 17:12:10
++				324 heading Содержащиеся Файлы По Типу, Value: 4, ID: section-title
++					325 text Содержащиеся Файлы По Типу
++				326 text XML
++				327 text 3
++				328 text BMP
++				329 text 14
++				330 text ПОРТАТИВНЫЙ ИСПОЛНЯЕМЫЙ ФАЙЛ
++				331 text 315
++				332 text НЕИЗВЕСТНО
++				333 text 589
++				334 heading Содержащиеся Файлы По Расширению, Value: 4, ID: section-title
++					335 text Содержащиеся Файлы По Расширению
++				336 text SYS
++				337 text 1
++				338 text PRN
++				339 text 1
++				340 text AVI
++				341 text 1
++				342 text SSI
++				343 text 1
++				344 text INX
++				345 text 1
++				346 text CMD
++				347 text 1
++				348 text INX
++				349 text 2
++				350 text DS
++				351 text 2
++				352 text LOC
++				353 text 2
++				354 text IN_
++				355 text 2
++				356 text ICC
++				357 text 2
++				358 text CTD
++				359 text 2
++				360 text INI
++				361 text 2
++				362 text EX_
++				363 text 3
++				364 text XML
++				365 text 3
++				366 text ICO
++				367 text 3
++				368 text BIN
++				369 text 3
++				370 text HDR
++				371 text 3
++				372 text STR
++				373 text 3
++				374 text IPB
++				375 text 4
++				376 text ИНФ
++				377 text 4
++				378 text ISS
++				379 text 5
++				380 text КАБ
++				381 text 6
++				382 text INI
++				383 text 9
++				384 text BMP
++				385 text 10
++				386 text SYS
++				387 text 17
++				388 text STR
++				389 text 25
++				390 text PPD
++				391 text 36
++				392 text SMT
++				393 text 38
++				394 text ВЕРСИЯ
++				395 text 38
++				396 text ИНФ
++				397 text 39
++				398 text DAT
++				399 text 40
++				400 text DLL
++				401 text 40
++				402 text КОТ
++				403 text 44
++				404 text TRS
++				405 text 71
++				406 text EXE
++				407 text 72
++				408 text DAT
++				409 text 87
++				410 text CHM
++				411 text 113
++				412 text DLL
++				413 text 185
+The focused UI element is 51 tab (selected, settable, boolean) ПОДРОБНОСТИ, Value: 1, ID: report-tab-details

@@ -1,0 +1,435 @@
+Browser tab: 612933605, Title: "VirusTotal - Файл - 7f4f467a8a5274cf7ae5d3565149e0eea55e0e794649d2482a297b6a37f8791d", URL: "https://www.virustotal.com/gui/file/7f4f467a8a5274cf7ae5d3565149e0eea55e0e794649d2482a297b6a37f8791d/details".
+1 AXWebArea VirusTotal - Файл - 7f4f467a8a5274cf7ae5d3565149e0eea55e0e794649d2482a297b6a37f8791d, URL: virustotal.com/gui/file/7f4f467a8a5274cf7ae5d3565149e0eea55e0e794649d2482a297b6a37f8791d/details
+	2 container
+		3 button (collapsed) Description: Открытый бот-помощник, Secondary Actions: Expand
+			4 image
+			5 image
+	6 container view-container
+		7 container
+			8 link Description: Закрыть сообщение, Value: virustotal.com/gui/#
+			9 container
+				10 link Description: Главная, Value: virustotal.com/gui/home
+				11 container
+					12 button Поиск
+						13 image
+					14 text field (settable) Value: 7f4f467a8a5274cf7ae5d3565149e0eea55e0e794649d2482a297b6a37f8791d, ID: searchInput
+				15 button Загрузить файл
+					16 image
+				17 button (collapsed) Description: Уведомления, Secondary Actions: Expand
+					18 image
+					19 text Непрочитанные уведомления
+				20 button Связаться со службой поддержки
+					21 image
+				22 link Description: Войти, Value: virustotal.com/sign-in
+				23 link Description: Зарегистрироваться, Value: virustotal.com/gui/join-us
+		24 container
+			293 text 48
+			26 container
+				294 text /  71
+			28 image chart
+			295 text Рейтинг сообщества 18
+			30 button Проголосуйте за
+				31 image
+			32 button Проголосовать против
+				33 image
+			296 text 48 из 71 поставщиков решений в области безопасности пометили этот файл как вредоносный.
+			35 button Переанализировать, ID: reanalize
+				297 text Переанализировать
+			36 container main
+				37 button (collapsed) Аналогичный, Secondary Actions: Expand
+					298 text Аналогичный
+			38 container main
+				39 button (collapsed) Подробнее, Secondary Actions: Expand
+					299 text Подробнее
+			300 text 7f4f467a8a5274cf7ae5d3565149e0eea55e0e794649d2482a297b6a37f8791d
+			301 text KMSAuto x64.exe
+			302 text Размер
+			303 text 3,65 МБ
+			304 text Дата последнего анализа
+			45 container Пн 02 ноя 2026 17:25:58 GMT+0300 (Москва, стандартное время)
+				305 text 15 дней назад
+			47 link Description: peexe, Value: virustotal.com/gui/search?query=entity%3Afile%20tag%3Apeexe
+			48 link Description: calls-wmi, Value: virustotal.com/gui/search?query=entity%3Afile%20tag%3Acalls-wmi
+			49 link Description: наложение, Value: virustotal.com/gui/search?query=entity%3Afile%20tag%3Aoverlay
+			50 link Description: модули среды выполнения, Value: virustotal.com/gui/search?query=entity%3Afile%20tag%3Aruntime-modules
+			51 link Description: подписано, Value: virustotal.com/gui/search?query=entity%3Afile%20tag%3Asigned
+			52 link Description: проверяет сетевые адаптеры, Value: virustotal.com/gui/search?query=entity%3Afile%20tag%3Achecks-network-adapters
+			53 link Description: поврежденный, Value: virustotal.com/gui/search?query=entity%3Afile%20tag%3Acorrupt
+			54 link Description: 64 бита, Value: virustotal.com/gui/search?query=entity%3Afile%20tag%3A64bits
+			55 link Description: invalid-signature, Value: virustotal.com/gui/search?query=entity%3Afile%20tag%3Ainvalid-signature
+			56 link Description: detect-debug-environment, Value: virustotal.com/gui/search?query=entity%3Afile%20tag%3Adetect-debug-environment
+			57 link Description: прямой доступ к тактовой частоте процессора, Value: virustotal.com/gui/search?query=entity%3Afile%20tag%3Adirect-cpu-clock-access
+			58 link Description: upx, Value: virustotal.com/gui/search?query=entity%3Afile%20tag%3Aupx
+			59 tab group
+				60 tab (selectable, settable, boolean) ОБНАРУЖЕНИЕ, ID: report-tab-detection, Value: 0
+ОБНАРУЖЕНИЕ
+				61 tab (selected, settable, boolean) ПОДРОБНОСТИ, Value: 1, ID: report-tab-details
+					306 text ПОДРОБНОСТИ
+				62 tab (selectable, settable, boolean) СВЯЗИ, ID: report-tab-relations, Value: 0
+СВЯЗИ
+				63 tab (selectable, settable, boolean) ПОВЕДЕНИЕ, ID: report-tab-behavior, Value: 0
+ПОВЕДЕНИЕ
+				64 tab (selectable, settable, boolean) СООБЩЕСТВО 2, ID: report-tab-community, Value: 0
+СООБЩЕСТВО
+2
+			65 link Description: Присоединяйтесь к нашему сообществу, Value: virustotal.com/gui/join-us
+			307 text  и получите доступ к дополнительной информации от сообщества и результатам краудсорсинговых проверок, а также ключ API для 
+			67 link Description: автоматизации проверок., Value: docs.virustotal.com/reference/overview
+			308 container
+				309 text Основные свойства
+				310 button Description: Дополнительная информация, ID: info
+			311 container
+				312 text MD5 f582caac417afacd7ee7d2c2c3233e18 SHA-1 d2b17ebc8f15fccbbcd834693e685acef4a32544 SHA-256 7f4f467a8a5274cf7ae5d3565149e0eea55e0e794649d2482a297b6a37f8791d Вхаш 03603e0f7d101013z11z401013z1015z11z1011z1019z Authentihash cfa3e1ee88fc28a68f594ab8a5b621e248e07634419032550c7fed7fd5a98eca Имфаш 174919dbb525e33d24eb72d639235c3d SSDEEP 98304:a+yDYXLY8M+EHZ3AX4CqvUEjQQvfnyu/Z380NKrBX/rhpxNjGg+fYl4XZaKTazJ:Vy4z2AXzojQQ3nB80QZfDu5TCJ TLSH T1E80633BA59916265F9802D308B9E7DE10425BC761A0D32713E01DF9C787B9C2EF9E70B Тип файла Win32 EXE
+				313 container
+					314 text исполняемый файл окна win32 пе peexe
+				315 text Магия Исполняемый файл PE32+ (графический интерфейс пользователя) x86-64 для MS Windows TrID
+				316 link Description: Исполняемый файл Win64, сжатый с помощью UPX (52,5%), Value: virustotal.com/gui/
+				317 link Description: Исполняемый файл Win32, сжатый с помощью UPX (20,2%), Value: virustotal.com/gui/
+				318 link Description: Исполняемый файл, скомпилированный Microsoft Visual C++ (универсальный) (12,3%), Value: virustotal.com/gui/
+				319 link Description: Исполняемый файл Win64 (универсальный) (4,8%), Value: virustotal.com/gui/
+				320 link Description: Исполняемый файл Win16 NE (универсальный) (3,7%), Value: virustotal.com/gui/
+				321 text DetectItEasy
+				322 link Description: PE64, Value: virustotal.com/gui/
+				323 link Description: Упаковщик: UPX (3.95) [NRV,brute], Value: virustotal.com/gui/
+				324 link Description: Компоновщик: Polink (2.50*) [GUI64,admin,signed], Value: virustotal.com/gui/
+				325 link Description: Инструмент для подписи: Windows Authenticode (2.0) [PKCS #7], Value: virustotal.com/gui/
+				326 text Магика PEBIN Размер файла 3,65 МБ (3829096 байт)
+			327 container
+				328 button Description: Дополнительная информация, ID: info
+			329 container
+				330 text Время создания 2018-09-29 05:45:02 UTC Дата подписи 2018-09-29 05:57:00 UTC Впервые замечен в дикой природе 2019-11-23 01:27:28 UTC Первая отправка 2018-10-01 07:40:43 UTC Последняя отправка 2026-11-11 02:08:25 UTC Последний анализ 2026-11-02 14:25:58 UTC
+			331 container
+				332 button Description: Дополнительная информация, ID: info
+			333 content list
+				334 text KMSAuto x64.exe
+				335 text kmsauto x64.exe
+				336 text file.exe
+				337 text KMSAuto_x64.exe
+				338 text bcs1r.exe
+				339 text gKMSAuto x64.exe
+				340 text KMSAutox64.exe
+				341 text KMSAuto x64 (1).exe
+			342 container
+				343 button Description: Дополнительная информация, ID: info
+			344 container
+				345 heading Проверка Подписи, Value: 4, ID: section-title
+					346 text Проверка Подписи
+				347 image
+				348 text Цепочка сертификатов обработана, но завершилась корневым сертификатом, которому не доверяет поставщик доверия.
+				349 heading Информация О Версии Файла, Value: 4, ID: section-title
+					350 text Информация О Версии Файла
+				351 text Дата подписания
+				352 text 2018-09-29 05:57:00 UTC
+				353 heading Подписанты, Value: 4, ID: section-title
+					354 text Подписанты
+				355 button (collapsed) Description: Команда WZ, Secondary Actions: Expand
+					356 image
+				357 text Команда WZ
+				358 heading Сертификаты X509, Value: 4, ID: section-title
+					359 text Сертификаты X509
+				360 button (collapsed) Description: Команда WZ, Secondary Actions: Expand
+					361 image
+				362 text Команда WZ
+				363 button (collapsed) Description: Устройство подписи времени COMODO SHA-1, Secondary Actions: Expand
+					364 image
+				365 text Устройство подписи времени COMODO SHA-1
+				366 button (collapsed) Description: Команда WZ, Secondary Actions: Expand
+					367 image
+				368 text WZTeam
+				369 button (collapsed) Description: Устройство для подписи времени COMODO SHA-256, Secondary Actions: Expand
+					370 image
+				371 text COMODO SHA-256 Time Stamping Signer
+				372 heading SpcSpOpusInfo, Value: 4, ID: section-title
+					373 text SpcSpOpusInfo
+				374 button (collapsed) Description: KMSAuto x64 (Ratiborus, MSFree Inc.), Secondary Actions: Expand
+					375 image
+				376 text KMSAuto x64 (Ratiborus, MSFree Inc.)
+				377 button (collapsed) Description: KMSAuto x64 (Ratiborus, MSFree Inc.), Secondary Actions: Expand
+					378 image
+				379 text KMSAuto x64 (Ratiborus, MSFree Inc.)
+			380 container
+				381 text Portable Executable Info
+				382 button Description: Дополнительная информация, ID: info
+			383 container
+				384 heading Header, Value: 4, ID: section-title
+					385 text Header
+				386 text Target Machine
+				387 text x64
+				388 text Compilation Timestamp
+				389 text 2018-09-29 05:45:02 UTC
+				390 text Entry Point
+				391 text 5297360
+				392 text Contained Sections
+				393 text 3
+				394 heading Sections, Value: 4, ID: section-title
+					395 text Sections
+				396 table
+					397 row
+						398 cell
+							399 text Name
+						400 cell
+							401 text Virtual Address
+						402 cell
+							403 text Virtual Size
+						404 cell
+							405 text Raw Size
+						406 cell
+							407 text Entropy
+						408 cell
+							409 text MD5
+						410 cell
+							411 text Chi2
+					412 row
+						413 cell
+							414 text UPX0
+						415 cell
+							416 text 4096
+						417 cell
+							418 text 1519616
+						419 cell
+							420 text 0
+						421 cell
+							422 text 0
+						423 cell
+							424 text d41d8cd98f00b204e9800998ecf8427e
+						425 cell
+							426 text -1
+					427 row
+						428 cell
+							429 text UPX1
+						430 cell
+							431 text 1523712
+						432 cell
+							433 text 3776512
+						434 cell
+							435 text 3774464
+						436 cell
+							437 text 7.81
+						438 cell
+							439 text 57e7323248a89640b467e4fe70e27bbf
+						440 cell
+							441 text 3737398
+					442 row
+						443 cell
+							444 text .rsrc
+						445 cell
+							446 text 5300224
+						447 cell
+							448 text 49152
+						449 cell
+							450 text 47616
+						451 cell
+							452 text 4.5
+						453 cell
+							454 text 65dccc97ab4a06a2d0d32eeeb96f0a5d
+						455 cell
+							456 text 2705056.75
+				457 heading Imports, Value: 4, ID: section-title
+					458 text Imports
+				459 button (collapsed) Description: ADVAPI32.DLL, Secondary Actions: Expand
+					460 image
+				461 text ADVAPI32.DLL
+				462 button (collapsed) Description: COMCTL32.DLL, Secondary Actions: Expand
+					463 image
+				464 text COMCTL32.DLL
+				465 button (collapsed) Description: GDI32.DLL, Secondary Actions: Expand
+					466 image
+				467 text GDI32.DLL
+				468 button (collapsed) Description: gdiplus.dll, Secondary Actions: Expand
+					469 image
+				470 text gdiplus.dll
+				471 button (collapsed) Description: ICMP.DLL, Secondary Actions: Expand
+					472 image
+				473 text ICMP.DLL
+				474 button (collapsed) Description: IMAGEHLP.DLL, Secondary Actions: Expand
+					475 image
+				476 text IMAGEHLP.DLL
+				477 button (collapsed) Description: IPHLPAPI.DLL, Secondary Actions: Expand
+					478 image
+				479 text IPHLPAPI.DLL
+				480 button (collapsed) Description: KERNEL32.DLL, Secondary Actions: Expand
+					481 image
+				482 text KERNEL32.DLL
+				483 button (collapsed) Description: MSI.DLL, Secondary Actions: Expand
+					484 image
+				485 text MSI.DLL
+				486 button (collapsed) Description: msvcrt.dll, Secondary Actions: Expand
+					487 image
+				488 text msvcrt.dll
+				489 button (collapsed) Show 12 more, Secondary Actions: Expand
+					490 image
+					491 text Show 12 more
+				492 heading Contained Resources By Type, Value: 4, ID: section-title
+					493 text Contained Resources By Type
+				494 text RT_ICON
+				495 text 9
+				496 text RT_MANIFEST
+				497 text 1
+				498 text RT_VERSION
+				499 text 1
+				500 text RT_GROUP_ICON
+				501 text 1
+				502 heading Contained Resources By Language, Value: 4, ID: section-title
+					503 text Contained Resources By Language
+				504 text ENGLISH US
+				505 text 12
+				506 heading Contained Resources, Value: 4, ID: section-title
+					507 text Contained Resources
+				508 table
+					509 row
+						510 cell
+							511 text SHA-256
+						512 cell
+							513 text File Type
+						514 cell
+							515 text Type
+						516 cell
+							517 text Language
+						518 cell
+							519 text Entropy
+						520 cell
+							521 text Chi2
+					522 row
+						523 cell
+							524 text a5b578dd05dd966b8154c45589d9f4c4997c388f89cd1615f0507594f9671b8f
+						525 cell
+							526 text unknown
+						527 cell
+							528 text RT_ICON
+						529 cell
+							530 text ENGLISH US
+						531 cell
+							532 text 4.77
+						533 cell
+							534 text 195288.77
+					535 row
+						536 cell
+							537 text 2902fad50697e55603cdf43006ecb62a518dcb01872ba79d11ea1719c04868ff
+						538 cell
+							539 text unknown
+						540 cell
+							541 text RT_ICON
+						542 cell
+							543 text ENGLISH US
+						544 cell
+							545 text 5.3
+						546 cell
+							547 text 93928.27
+					548 row
+						549 cell
+							550 text cc3506eadd7e416b621899c23c435280f2869dc45a66b99b95ac0d92df654261
+						551 cell
+							552 text unknown
+						553 cell
+							554 text RT_ICON
+						555 cell
+							556 text ENGLISH US
+						557 cell
+							558 text 4.35
+						559 cell
+							560 text 127802.13
+					561 row
+						562 cell
+							563 text 8d20d73af732650caa2467f207905a0f30af8270243306f84afba87102301462
+						564 cell
+							565 text unknown
+						566 cell
+							567 text RT_ICON
+						568 cell
+							569 text ENGLISH US
+						570 cell
+							571 text 3.03
+						572 cell
+							573 text 173320.81
+					574 row
+						575 cell
+							576 text 737f61d83e94b9f96fa7d8a2e341e0120eee33b4aa0ddb24e61fca4d8ed60090
+						577 cell
+							578 text unknown
+						579 cell
+							580 text RT_ICON
+						581 cell
+							582 text ENGLISH US
+						583 cell
+							584 text 3.79
+						585 cell
+							586 text 1082993.5
+				587 button (collapsed) Description: Развернуть список, Secondary Actions: Expand
+					588 image
+					589 text Show 7 more
+				590 heading Overlay, Value: 4, ID: section-title
+					591 text Overlay
+				592 text chi2
+				593 text 8934.97
+				594 text filetype
+				595 text unknown
+				596 text entropy
+				597 text 7.441218376159668
+				598 text offset
+				599 text 3822592
+				600 text size
+				601 text 6504
+				602 text md5
+				603 text 8ab0ad576e8c4a3a1cd9fb10b141de45
+		233 container main-footer
+			234 container
+				235 heading Наш продукт, Value: 2
+					236 link Description: Наш продукт, Value: docs.virustotal.com/docs/how-it-works, ID: virustotal-virustotal-footer
+				237 content list
+					238 link Description: VirusTotal AI, Value: ai.virustotal.com/, ID: ai-virustotal-footer
+					239 link Description: Свяжитесь с нами, Value: virustotal.com/gui/contact-us, ID: contact-us-virustotal-footer
+					240 link Description: Получить поддержку, Value: virustotal.com/gui/contact-us/technical-support, ID: get-support-virustotal-footer
+					241 link Description: Как это работает, Value: docs.virustotal.com/docs/how-it-works, ID: how-it-works-virustotal-footer
+					242 container
+						243 link Description: Условия использования, Value: cloud.google.com/terms, ID: tos-virustotal-footer
+						244 text  | 
+						245 link Description: Политика конфиденциальности, Value: cloud.google.com/terms/secops/privacy-notice, ID: privacy-policy-virustotal-footer
+					246 container
+						247 link Description: Блог, Value: blog.virustotal.com/, ID: blog-virustotal-footer
+						248 text  | 
+						249 link Description: Релизы, Value: releases.virustotal.com/, ID: releases-virustotal-footer
+			250 container
+				251 heading Сообщество, Value: 2
+					252 link Description: Сообщество, Value: docs.virustotal.com/docs/community, ID: community-community-footer
+				253 content list
+					254 link Description: Присоединиться к сообществу, Value: virustotal.com/gui/join-us, ID: join-community-community-footer
+					255 link Description: Голосуйте и оставляйте комментарии, Value: docs.virustotal.com/docs/comments, ID: vote-and-comment-community-footer
+					256 link Description: Авторы, Value: docs.virustotal.com/docs/contributors, ID: contributors-community-footer
+					257 link Description: Лучшие пользователи, Value: virustotal.com/gui/top-users, ID: top-users-community-footer
+					258 link Description: Обсуждения сообщества, Value: virustotal.com/gui/community-buzz, ID: community-buzz-community-footer
+			259 container
+				260 heading Инструменты, Value: 2
+					261 link Description: Инструменты, Value: docs.virustotal.com/docs/tools-overview, ID: tools-tools-footer
+				262 content list
+					263 link Description: API-скрипты, Value: docs.virustotal.com/docs/api-scripts-and-client-libraries, ID: api-scripts-tools-footer
+					264 link Description: ЯРА, Value: docs.virustotal.com/docs/whats-vthunting, ID: yara-tools-footer
+					265 link Description: Настольные приложения, Value: docs.virustotal.com/docs/desktop-apps, ID: desktop-apps-tools-footer
+					266 link Description: Расширения для браузера, Value: docs.virustotal.com/docs/browser-extensions, ID: browser-extensions-tools-footer
+					267 link Description: Мобильное приложение, Value: docs.virustotal.com/docs/mobile-apps, ID: mobile-app-tools-footer
+			268 container
+				269 heading Премиум-услуги, Value: 2
+					270 link Description: Премиум-услуги, Value: virustotal.com/gui/services-overview, ID: premium-services-premium-footer
+				271 content list
+					272 link Description: Получить демоверсию, Value: virustotal.com/gui/contact-us/premium-services, ID: get-a-demo-premium-footer
+					273 link Description: Интеллект, Value: virustotal.com/gui/intelligence-overview, ID: intelligence-premium-footer
+					274 link Description: Охота, Value: virustotal.com/gui/hunting-overview, ID: hunting-premium-footer
+					275 link Description: График, Value: virustotal.com/gui/graph-overview, ID: graph-premium-footer
+					276 container
+						277 link Description: API , Value: docs.virustotal.com/reference/overview, ID: api-premium-footer
+						278 link Description: v3, Value: docs.virustotal.com/reference/overview, ID: v3-premium-footer
+						279 text  | 
+						280 link Description: v2, Value: docs.virustotal.com/v2.0/reference/getting-started, ID: v2-premium-footer
+			281 container
+				282 heading Документация, Value: 2
+					283 link Description: Документация, Value: docs.virustotal.com/docs/, ID: documentation-documentation-free-footer
+				284 content list
+					285 link Description: Поиск, Value: docs.virustotal.com/docs/searching, ID: searching-documentation-free-footer
+					286 link Description: Отчеты, Value: docs.virustotal.com/docs/results-reports, ID: reports-documentation-free-footer
+					287 container
+						288 link Description: API , Value: docs.virustotal.com/reference/overview, ID: api-documentation-free-footer
+						289 link Description: v3, Value: docs.virustotal.com/reference/overview, ID: v3-documentation-free-footer
+						290 text  | 
+						291 link Description: v2, Value: docs.virustotal.com/v2.0/reference/getting-started, ID: v2-documentation-free-footer
+					292 link Description: Варианты использования, Value: virustotal.com/getstarted/, ID: use-cases-documentation-free-footer
+
+The focused UI element is 61 tab (selected, settable, boolean) ПОДРОБНОСТИ, Value: 1, ID: report-tab-details

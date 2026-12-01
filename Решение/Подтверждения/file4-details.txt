@@ -1,0 +1,497 @@
+Browser tab: 612933605, Title: "VirusTotal - Файл - b45a8ed74a4fa6897139bf9c616639811f0304d6f59efef8fc55301e9ab43998", URL: "https://www.virustotal.com/gui/file/b45a8ed74a4fa6897139bf9c616639811f0304d6f59efef8fc55301e9ab43998/details".
+1 AXWebArea VirusTotal - Файл - b45a8ed74a4fa6897139bf9c616639811f0304d6f59efef8fc55301e9ab43998, URL: virustotal.com/gui/file/b45a8ed74a4fa6897139bf9c616639811f0304d6f59efef8fc55301e9ab43998/details
+	2 container
+		3 button (collapsed) Description: Открытый бот-помощник, Secondary Actions: Expand
+			4 image
+			5 image
+	6 container view-container
+		7 container
+			8 link Description: Закрыть сообщение, Value: virustotal.com/gui/#
+			9 container
+				10 link Description: Главная, Value: virustotal.com/gui/home
+				11 container
+					12 button Поиск
+						13 image
+					14 text field (settable) Value: b45a8ed74a4fa6897139bf9c616639811f0304d6f59efef8fc55301e9ab43998, ID: searchInput
+				15 button Загрузить файл
+					16 image
+				17 button (collapsed) Description: Уведомления, Secondary Actions: Expand
+					18 image
+					19 text Непрочитанные уведомления
+				20 button Связаться со службой поддержки
+					21 image
+				22 link Description: Войти, Value: virustotal.com/sign-in
+				23 link Description: Зарегистрироваться, Value: virustotal.com/gui/join-us
+		24 container
+			278 text 0
+			26 container
+				279 text /  71
+			28 image chart
+			280 text Рейтинг сообщества •
+			30 button Проголосуйте за
+				31 image
+			32 button Проголосовать против
+				33 image
+			281 text Ни один из поставщиков решений в области безопасности не пометил этот файл как вредоносный.
+			35 button Переанализировать, ID: reanalize
+				282 text Переанализировать
+			36 container main
+				37 button (collapsed) Аналогичный, Secondary Actions: Expand
+					283 text Аналогичный
+			38 container main
+				39 button (collapsed) Подробнее, Secondary Actions: Expand
+					284 text Подробнее
+			285 text b45a8ed74a4fa6897139bf9c616639811f0304d6f59efef8fc55301e9ab43998
+			286 text CrystalDiskInfo9_4_4.exe
+			287 text Размер
+			288 text 5,64 МБ
+			289 text Дата последнего анализа
+			45 container Пн 28 сен 2026 18:07:24 GMT+0300 (Москва, стандартное время)
+				290 text 1 месяц назад
+			47 link Description: peexe, Value: virustotal.com/gui/search?query=entity%3Afile%20tag%3Apeexe
+			48 link Description: проверяет наличие свободного места на диске, Value: virustotal.com/gui/search?query=entity%3Afile%20tag%3Achecks-disk-space
+			49 link Description: calls-wmi, Value: virustotal.com/gui/search?query=entity%3Afile%20tag%3Acalls-wmi
+			50 link Description: detect-debug-environment, Value: virustotal.com/gui/search?query=entity%3Afile%20tag%3Adetect-debug-environment
+			51 link Description: наложение, Value: virustotal.com/gui/search?query=entity%3Afile%20tag%3Aoverlay
+			52 link Description: checks-usb-bus, Value: virustotal.com/gui/search?query=entity%3Afile%20tag%3Achecks-usb-bus
+			53 link Description: подписано, Value: virustotal.com/gui/search?query=entity%3Afile%20tag%3Asigned
+			54 tab group
+				55 tab (selectable, settable, boolean) ОБНАРУЖЕНИЕ, ID: report-tab-detection, Value: 0
+ОБНАРУЖЕНИЕ
+				56 tab (selected, settable, boolean) ПОДРОБНОСТИ, Value: 1, ID: report-tab-details
+					291 text ПОДРОБНОСТИ
+				57 tab (selectable, settable, boolean) СВЯЗИ, ID: report-tab-relations, Value: 0
+СВЯЗИ
+				58 tab (selectable, settable, boolean) BEHAVIOR, Value: 0, ID: report-tab-behavior
+				59 tab (selectable, settable, boolean) СООБЩЕСТВО 7, ID: report-tab-community, Value: 0
+СООБЩЕСТВО
+7
+			60 link Description: Присоединяйтесь к нашему сообществу, Value: virustotal.com/gui/join-us
+			292 text  и получите доступ к дополнительной информации от сообщества и результатам краудсорсинговых проверок, а также ключ API для 
+			62 link Description: автоматизации проверок., Value: docs.virustotal.com/reference/overview
+			293 container
+				294 text Основные свойства
+				295 button Description: Дополнительная информация, ID: info
+			296 container
+				297 text MD5 36958921070cfc048231af24f5fd7302 SHA-1 4414b4c54bc736a3a0609b756369629aeeeab184 SHA-256 b45a8ed74a4fa6897139bf9c616639811f0304d6f59efef8fc55301e9ab43998 Вхаш 0560a6665d5c0d5d151c009016z641z25zbaz1003cz3 Authentihash 23b0275ea933ff76fe7650f913e29aa0e5bf2642cec443f24b4d1228846646f7 Имфаш e569e6f445d32ba23766ad67d1e3787f SSDEEP 98304:SkLpSFbwaZxYHv570zMJe4cifTlEN6MMHwA6O03JhaDtrg7y7W:9pSFbwMxGp8MJzciLlEZ0703vY/7W TLSH T17856123FB268753EC56E1B3245B393609A7BBB61A80A8C1F07F4081DCF664711E3BA55 Тип файла Win32 EXE
+				298 container
+					299 text исполняемый файл окна win32 пе peexe
+				300 text Магия Исполняемый файл PE32 (графический интерфейс пользователя) для Intel 80386, для MS Windows TrID
+				301 link Description: Установщик Inno Setup (63,8%), Value: virustotal.com/gui/
+				302 link Description: Win32 EXE PECompact сжатый (универсальный) (24,7%), Value: virustotal.com/gui/
+				303 link Description: Исполняемый файл Win64 (универсальный) (3,8%), Value: virustotal.com/gui/
+				304 link Description: Исполняемый файл Win32 (универсальный) (2,6%), Value: virustotal.com/gui/
+				305 link Description: Исполняемый файл Delphi для Win16/32 (1,2%), Value: virustotal.com/gui/
+				306 text DetectItEasy
+				307 link Description: PE32, Value: virustotal.com/gui/
+				308 link Description: Установщик: Inno Setup Module (6.1.0) [unicode], Value: virustotal.com/gui/
+				309 link Description: Компилятор: Embarcadero Delphi (10.3 Rio) [Профессиональный], Value: virustotal.com/gui/
+				310 link Description: Компоновщик: Turbo Linker (2.25*,Delphi [GUI32,signed], Value: virustotal.com/gui/
+				311 text Магика PEBIN Размер файла 5,64 МБ (5918840 байт)
+			312 container
+				313 text История
+				314 button Description: Дополнительная информация, ID: info
+			315 container
+				316 text Время создания 2022-04-14 16:10:23 UTC Дата подписи 2024-09-05 12:31:00 UTC Первая отправка 2024-09-05 13:22:16 UTC Последняя отправка 2026-11-17 23:30:34 UTC Последний анализ 2026-09-28 15:07:24 UTC
+			317 container
+				318 button Description: Дополнительная информация, ID: info
+			319 container
+				320 content list
+					321 text CrystalDiskInfo9_4_4.exe
+					322 text crystaldiskinfo-9-4-4.exe
+					323 text CrystalDiskInfo9_4_4%281%29.exe
+					324 text CrystalDiskInfo_v9.4.4.exe
+					325 text CrystalDiskInfo9_4_4(1).exe
+					326 text CrystalDiskInfo.exe
+					327 text crystaldiskinfo-windows-9.5.0-33454.exe
+					328 text mvkh5.exe
+					329 text 4414b4c54bc736a3a0609b756369629aeeeab184.bin
+					330 text CrystalDiskInfo9-4-4.exe
+				331 button (collapsed) Показать еще 26, Secondary Actions: Expand
+					332 image
+					333 text Показать еще 26
+			334 container
+				335 button Description: Дополнительная информация, ID: info
+			336 container
+				337 heading Проверка Подписи, Value: 4, ID: section-title
+					338 text Проверка Подписи
+				339 image
+				340 text Подписанный файл, действительная подпись
+				341 heading Информация О Версии Файла, Value: 4, ID: section-title
+					342 text Информация О Версии Файла
+				343 text Авторские права
+				344 text Мир кристальной росы
+				345 text Продукт
+				346 text CrystalDiskInfo 9.4.4
+				347 text Описание
+				348 text Настройка CrystalDiskInfo
+				349 text Версия файла
+				350 text 9.4.4
+				351 text Комментарии
+				352 text Данная установка была выполнена с помощью Inno Setup.
+				353 text Дата подписания
+				354 text 2024-09-05 12:31:00 UTC
+				355 heading Подписанты, Value: 4, ID: section-title
+					356 text Подписанты
+				357 button (collapsed) Description: Разработчик с открытым исходным кодом, Нориюки Миядзаки., Secondary Actions: Expand
+					358 image
+				359 text Разработчик с открытым исходным кодом, Нориюки Миядзаки.
+				360 button (collapsed) Description: Подписание кода Certum 2021 CA, Secondary Actions: Expand
+					361 image
+				362 text Подписание кода Certum 2021 CA
+				363 button (collapsed) Description: Certum Trusted Network CA 2, Secondary Actions: Expand
+					364 image
+				365 text Certum Trusted Network CA 2
+				366 button (collapsed) Description: Certum Trusted Network CA, Secondary Actions: Expand
+					367 image
+				368 text Certum Trusted Network CA
+				369 heading Подписанты-Контр-Абоненты, Value: 4, ID: section-title
+					370 text Подписанты-Контр-Абоненты
+				371 button (collapsed) Description: Certum Timestamp 2023, Secondary Actions: Expand
+					372 image
+				373 text Certum Timestamp 2023
+				374 button (collapsed) Description: Certum Timestamping 2021 CA, Secondary Actions: Expand
+					375 image
+				376 text Certum Timestamping 2021 CA
+				377 button (collapsed) Description: Certum Trusted Network CA 2, Secondary Actions: Expand
+					378 image
+				379 text Certum Trusted Network CA 2
+				380 button (collapsed) Description: Certum Trusted Network CA, Secondary Actions: Expand
+					381 image
+				382 text Certum Trusted Network CA
+				383 heading Сертификаты X509, Value: 4, ID: section-title
+					384 text Сертификаты X509
+				385 button (collapsed) Description: Certum Trusted Network CA 2, Secondary Actions: Expand
+					386 image
+				387 text Certum Trusted Network CA 2
+				388 button (collapsed) Description: Разработчик с открытым исходным кодом, Нориюки Миядзаки., Secondary Actions: Expand
+					389 image
+				390 text Разработчик с открытым исходным кодом, Нориюки Миядзаки.
+				391 button (collapsed) Description: Certum Timestamp 2023, Secondary Actions: Expand
+					392 image
+				393 text Certum Timestamp 2023
+				394 button (collapsed) Description: Подписание кода Certum 2021 CA, Secondary Actions: Expand
+					395 image
+				396 text Подписание кода Certum 2021 CA
+				397 button (collapsed) Description: Certum Timestamping 2021 CA, Secondary Actions: Expand
+					398 image
+				399 text Certum Timestamping 2021 CA
+			400 container
+				401 text Portable Executable Info
+				402 button Description: Дополнительная информация, ID: info
+			403 container
+				404 heading Header, Value: 4, ID: section-title
+					405 text Header
+				406 text Target Machine
+				407 text Intel 386 or later processors and compatible processors
+				408 text Compilation Timestamp
+				409 text 2022-04-14 16:10:23 UTC
+				410 text Entry Point
+				411 text 745196
+				412 text Contained Sections
+				413 text 10
+				414 heading Sections, Value: 4, ID: section-title
+					415 text Sections
+				416 table
+					417 row
+						418 cell
+							419 text Name
+						420 cell
+							421 text Virtual Address
+						422 cell
+							423 text Virtual Size
+						424 cell
+							425 text Raw Size
+						426 cell
+							427 text Entropy
+						428 cell
+							429 text MD5
+						430 cell
+							431 text Chi2
+					432 row
+						433 cell
+							434 text .text
+						435 cell
+							436 text 4096
+						437 cell
+							438 text 735716
+						439 cell
+							440 text 735744
+						441 cell
+							442 text 6.36
+						443 cell
+							444 text 43af0a9476ca224d8e8461f1e22c94da
+						445 cell
+							446 text 7600667
+					447 row
+						448 cell
+							449 text .itext
+						450 cell
+							451 text 741376
+						452 cell
+							453 text 5768
+						454 cell
+							455 text 6144
+						456 cell
+							457 text 5.97
+						458 cell
+							459 text 185e04b9a1f554e31f7f848515dc890c
+						460 cell
+							461 text 95798.38
+					462 row
+						463 cell
+							464 text .data
+						465 cell
+							466 text 749568
+						467 cell
+							468 text 14244
+						469 cell
+							470 text 14336
+						471 cell
+							472 text 5.05
+						473 cell
+							474 text cab2107c933b696aa5cf0cc6c3fd3980
+						475 cell
+							476 text 526369.75
+					477 row
+						478 cell
+							479 text .bss
+						480 cell
+							481 text 765952
+						482 cell
+							483 text 28136
+						484 cell
+							485 text 0
+						486 cell
+							487 text 0
+						488 cell
+							489 text d41d8cd98f00b204e9800998ecf8427e
+						490 cell
+							491 text -1
+					492 row
+						493 cell
+							494 text .idata
+						495 cell
+							496 text 794624
+						497 cell
+							498 text 4060
+						499 cell
+							500 text 4096
+						501 cell
+							502 text 5.03
+						503 cell
+							504 text e7d1635e2624b124cfdce6c360ac21cd
+						505 cell
+							506 text 80427.12
+				507 button (collapsed) Description: Развернуть список, Secondary Actions: Expand
+					508 image
+					509 text Показать еще 5
+				510 heading Imports, Value: 4, ID: section-title
+					511 text Imports
+				512 button (collapsed) Description: kernel32.dll, Secondary Actions: Expand
+					513 image
+				514 text kernel32.dll
+				515 button (collapsed) Description: comctl32.dll, Secondary Actions: Expand
+					516 image
+				517 text comctl32.dll
+				518 button (collapsed) Description: version.dll, Secondary Actions: Expand
+					519 image
+				520 text version.dll
+				521 button (collapsed) Description: user32.dll, Secondary Actions: Expand
+					522 image
+				523 text user32.dll
+				524 button (collapsed) Description: oleaut32.dll, Secondary Actions: Expand
+					525 image
+				526 text oleaut32.dll
+				527 button (collapsed) Description: netapi32.dll, Secondary Actions: Expand
+					528 image
+				529 text netapi32.dll
+				530 button (collapsed) Description: advapi32.dll, Secondary Actions: Expand
+					531 image
+				532 text advapi32.dll
+				533 heading Exports, Value: 4, ID: section-title
+					534 text Exports
+				535 content list
+					536 text TMethodImplementationIntercept
+					537 text __dbk_fcall_wrapper
+					538 text dbkFCallWrapperAddr
+				539 heading Contained Resources By Type, Value: 4, ID: section-title
+					540 text Contained Resources By Type
+				541 text RT_STRING
+				542 text 11
+				543 text RT_ICON
+				544 text 10
+				545 text RT_RCDATA
+				546 text 3
+				547 text RT_GROUP_ICON
+				548 text 1
+				549 text RT_VERSION
+				550 text 1
+				551 text RT_MANIFEST
+				552 text 1
+				553 heading Contained Resources By Language, Value: 4, ID: section-title
+					554 text Contained Resources By Language
+				555 text NEUTRAL
+				556 text 14
+				557 text ENGLISH US
+				558 text 13
+				559 heading Contained Resources, Value: 4, ID: section-title
+					560 text Contained Resources
+				561 table
+					562 row
+						563 cell
+							564 text SHA-256
+						565 cell
+							566 text File Type
+						567 cell
+							568 text Type
+						569 cell
+							570 text Language
+						571 cell
+							572 text Entropy
+						573 cell
+							574 text Chi2
+					575 row
+						576 cell
+							577 text 689e072bec88a4f92eeadc6ada816cbcbedc4de9e76b27c38183f820bcc11e04
+						578 cell
+							579 text unknown
+						580 cell
+							581 text RT_ICON
+						582 cell
+							583 text ENGLISH US
+						584 cell
+							585 text 3.07
+						586 cell
+							587 text 93027.88
+					588 row
+						589 cell
+							590 text 3032bc8ec0d2b10c731ce65338958a69401a6ea5c13bf43236be1cadfaaa796f
+						591 cell
+							592 text unknown
+						593 cell
+							594 text RT_ICON
+						595 cell
+							596 text ENGLISH US
+						597 cell
+							598 text 3.16
+						599 cell
+							600 text 39150.02
+					601 row
+						602 cell
+							603 text 472af970994f80d1368af62de093894cdef4e2ea76f661eabc49e4f7e41a5860
+						604 cell
+							605 text неизвестно
+						606 cell
+							607 text RT_ICON
+						608 cell
+							609 text АНГЛИЙСКИЙ США
+						610 cell
+							611 text 3.51
+						612 cell
+							613 text 13936.22
+					614 row
+						615 cell
+							616 text 828bf50bd62a7fca6f0ee8d03970215d1550d31a4f9382b1608b76742ef8aa95
+						617 cell
+							618 text неизвестно
+						619 cell
+							620 text RT_ICON
+						621 cell
+							622 text АНГЛИЙСКИЙ США
+						623 cell
+							624 text 5.57
+						625 cell
+							626 text 132704.66
+					627 row
+						628 cell
+							629 text 5a2bcb6347493ac6873330f55603ae586a8b21ab1a7137f7b326b6e682827892
+						630 cell
+							631 text неизвестно
+						632 cell
+							633 text RT_ICON
+						634 cell
+							635 text АНГЛИЙСКИЙ США
+						636 cell
+							637 text 5.94
+						638 cell
+							639 text 59840.16
+				640 button (collapsed) Description: Развернуть список, Secondary Actions: Expand
+					641 image
+					642 text Показать еще 22
+				643 heading Наложение, Value: 4, ID: section-title
+					644 text Наложение
+				645 text chi2
+				646 text 519.57
+				647 text тип файла
+				648 text неизвестно
+				649 text энтропия
+				650 text 7.999924659729004
+				651 text смещение
+				652 text 857600
+				653 text размер
+				654 text 5061240
+				655 text md5
+				656 text bef61b18da3117bfd720c2750fa74b1e
+		218 container main-footer
+			219 container
+				220 heading Наш продукт, Value: 2
+					221 link Description: Наш продукт, Value: docs.virustotal.com/docs/how-it-works, ID: virustotal-virustotal-footer
+				222 content list
+					223 link Description: VirusTotal AI, Value: ai.virustotal.com/, ID: ai-virustotal-footer
+					224 link Description: Свяжитесь с нами, Value: virustotal.com/gui/contact-us, ID: contact-us-virustotal-footer
+					225 link Description: Получить поддержку, Value: virustotal.com/gui/contact-us/technical-support, ID: get-support-virustotal-footer
+					226 link Description: Как это работает, Value: docs.virustotal.com/docs/how-it-works, ID: how-it-works-virustotal-footer
+					227 container
+						228 link Description: Условия использования, Value: cloud.google.com/terms, ID: tos-virustotal-footer
+						229 text  | 
+						230 link Description: Политика конфиденциальности, Value: cloud.google.com/terms/secops/privacy-notice, ID: privacy-policy-virustotal-footer
+					231 container
+						232 link Description: Блог, Value: blog.virustotal.com/, ID: blog-virustotal-footer
+						233 text  | 
+						234 link Description: Релизы, Value: releases.virustotal.com/, ID: releases-virustotal-footer
+			235 container
+				236 heading Сообщество, Value: 2
+					237 link Description: Сообщество, Value: docs.virustotal.com/docs/community, ID: community-community-footer
+				238 content list
+					239 link Description: Присоединиться к сообществу, Value: virustotal.com/gui/join-us, ID: join-community-community-footer
+					240 link Description: Голосуйте и оставляйте комментарии, Value: docs.virustotal.com/docs/comments, ID: vote-and-comment-community-footer
+					241 link Description: Авторы, Value: docs.virustotal.com/docs/contributors, ID: contributors-community-footer
+					242 link Description: Лучшие пользователи, Value: virustotal.com/gui/top-users, ID: top-users-community-footer
+					243 link Description: Обсуждения сообщества, Value: virustotal.com/gui/community-buzz, ID: community-buzz-community-footer
+			244 container
+				245 heading Инструменты, Value: 2
+					246 link Description: Инструменты, Value: docs.virustotal.com/docs/tools-overview, ID: tools-tools-footer
+				247 content list
+					248 link Description: API-скрипты, Value: docs.virustotal.com/docs/api-scripts-and-client-libraries, ID: api-scripts-tools-footer
+					249 link Description: ЯРА, Value: docs.virustotal.com/docs/whats-vthunting, ID: yara-tools-footer
+					250 link Description: Настольные приложения, Value: docs.virustotal.com/docs/desktop-apps, ID: desktop-apps-tools-footer
+					251 link Description: Расширения для браузера, Value: docs.virustotal.com/docs/browser-extensions, ID: browser-extensions-tools-footer
+					252 link Description: Мобильное приложение, Value: docs.virustotal.com/docs/mobile-apps, ID: mobile-app-tools-footer
+			253 container
+				254 heading Премиум-услуги, Value: 2
+					255 link Description: Премиум-услуги, Value: virustotal.com/gui/services-overview, ID: premium-services-premium-footer
+				256 content list
+					257 link Description: Получить демоверсию, Value: virustotal.com/gui/contact-us/premium-services, ID: get-a-demo-premium-footer
+					258 link Description: Интеллект, Value: virustotal.com/gui/intelligence-overview, ID: intelligence-premium-footer
+					259 link Description: Охота, Value: virustotal.com/gui/hunting-overview, ID: hunting-premium-footer
+					260 link Description: График, Value: virustotal.com/gui/graph-overview, ID: graph-premium-footer
+					261 container
+						262 link Description: API , Value: docs.virustotal.com/reference/overview, ID: api-premium-footer
+						263 link Description: v3, Value: docs.virustotal.com/reference/overview, ID: v3-premium-footer
+						264 text  | 
+						265 link Description: v2, Value: docs.virustotal.com/v2.0/reference/getting-started, ID: v2-premium-footer
+			266 container
+				267 heading Документация, Value: 2
+					268 link Description: Документация, Value: docs.virustotal.com/docs/, ID: documentation-documentation-free-footer
+				269 content list
+					270 link Description: Поиск, Value: docs.virustotal.com/docs/searching, ID: searching-documentation-free-footer
+					271 link Description: Отчеты, Value: docs.virustotal.com/docs/results-reports, ID: reports-documentation-free-footer
+					272 container
+						273 link Description: API , Value: docs.virustotal.com/reference/overview, ID: api-documentation-free-footer
+						274 link Description: v3, Value: docs.virustotal.com/reference/overview, ID: v3-documentation-free-footer
+						275 text  | 
+						276 link Description: v2, Value: docs.virustotal.com/v2.0/reference/getting-started, ID: v2-documentation-free-footer
+					277 link Description: Варианты использования, Value: virustotal.com/getstarted/, ID: use-cases-documentation-free-footer
+
+The focused UI element is 56 tab (selected, settable, boolean) ПОДРОБНОСТИ, Value: 1, ID: report-tab-details

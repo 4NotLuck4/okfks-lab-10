@@ -1,0 +1,317 @@
+Browser tab: 612933605, Title: "VirusTotal - URL", URL: "https://www.virustotal.com/gui/url/abb5ddea57c82ce1a6637499144e2496e04e8f356a0fe0e011d69a3ee8f5c776".
+1 AXWebArea VirusTotal - URL, URL: virustotal.com/gui/url/abb5ddea57c82ce1a6637499144e2496e04e8f356a0fe0e011d69a3ee8f5c776
+	2 container
+		3 button (collapsed) Description: Открытый бот-помощник, Secondary Actions: Expand
+			4 image
+			5 image
+	6 container view-container
+		7 container
+			8 link Description: Закрыть сообщение, Value: virustotal.com/gui/#
+			9 container
+				10 link Description: Главная, Value: virustotal.com/gui/home
+				11 container
+					12 button Поиск
+						13 image
+					14 text field (settable) Value: https://www.microsoft.com/, ID: searchInput
+				15 button Загрузить файл
+					16 image
+				17 button (collapsed) Description: Уведомления, Secondary Actions: Expand
+					18 image
+					19 text Непрочитанные уведомления
+				20 button Связаться со службой поддержки
+					21 image
+				22 link Description: Войти, Value: virustotal.com/sign-in
+				23 link Description: Зарегистрироваться, Value: virustotal.com/gui/join-us
+		85 container
+			86 text 0
+			87 container
+				88 text /  93
+			89 image chart
+			90 text Community Score 157
+			91 button Vote up
+				92 image
+			93 button Vote down
+				94 image
+			95 container
+				96 text URL report for 2026-11-18 08:08:44 UTC .
+				97 button Reanalyze
+				98 container main
+					99 button (collapsed) More, Secondary Actions: Expand
+				100 button https://www.microsoft.com/
+				101 image
+				102 button https://www.microsoft.com/en-us
+				103 link Description: www.microsoft.com, Value: virustotal.com/gui/domain/www.microsoft.com
+				104 link Description: 184.29.36.91, Value: virustotal.com/gui/ip-address/184.29.36.91
+				105 text text/html
+				106 text external-resources
+				107 text iframes
+				108 text third-party-cookies
+				109 text trackers
+				110 container Status
+					111 text Status
+					112 text 200
+				113 container Content Type
+					114 text Content Type
+					115 text text/html; charset=utf-8
+				116 container Last Analysis Date
+					117 text Last Analysis Date
+					118 container Wed Nov 18 2026 11:08:44 GMT+0300 (Москва, стандартное время)
+						119 text 24 minutes ago
+			120 tab group
+				121 tab (selectable, settable, boolean) SUMMARY, Value: 0, ID: report-tab-gti-summary
+				122 tab (selected, settable, boolean) DETECTION, Value: 1, ID: report-tab-detection
+				123 tab (selectable, settable, boolean) DETAILS, Value: 0, ID: report-tab-details
+				124 tab (selectable, settable, boolean) COMMUNITY 30 +, Value: 0, ID: report-tab-community
+			125 link Description: Join our Community, Value: virustotal.com/gui/join-us
+			126 text  and enjoy additional community insights and crowdsourced detections, plus an API key to 
+			127 link Description: automate checks., Value: docs.virustotal.com/reference/overview
+			128 container
+				129 text Security vendors' analysis Abusix
+				130 image harmless
+				131 text Clean Acronis
+				132 image harmless
+				133 text Clean ADMINUSLabs
+				134 image harmless
+				135 text Clean AILabs (MONITORAPP)
+				136 image harmless
+				137 text Clean AlienVault
+				138 image harmless
+				139 text Clean Antiy-AVL
+				140 image harmless
+				141 text Clean BitDefender
+				142 image harmless
+				143 text Clean BlockList
+				144 image harmless
+				145 text Clean Blueliv
+				146 image harmless
+				147 text Clean Certego
+				148 image harmless
+				149 text Clean ChainPatrol
+				150 image harmless
+				151 text Clean Chong Lua Dao
+				152 image harmless
+				153 text Clean CINS Army
+				154 image harmless
+				155 text Clean CRDF
+				156 image harmless
+				157 text Clean CTX AI
+				158 image harmless
+				159 text Clean Cyble
+				160 image harmless
+				161 text Clean CyRadar
+				162 image harmless
+				163 text Clean desenmascara.me
+				164 image harmless
+				165 text Clean Dr.Web
+				166 image harmless
+				167 text Clean EmergingThreats
+				168 image harmless
+				169 text Clean Emsisoft
+				170 image harmless
+				171 text Clean ESET
+				172 image harmless
+				173 text Clean ESTsecurity
+				174 image harmless
+				175 text Clean Forcepoint ThreatSeeker
+				176 image harmless
+				177 text Clean Fortinet
+				178 image harmless
+				179 text Clean G-Data
+				180 image harmless
+				181 text Clean Google Safe Browsing
+				182 image harmless
+				183 text Clean GreenSnow
+				184 image harmless
+				185 text Clean Heimdal Security
+				186 image harmless
+				187 text Clean IPsum
+				188 image harmless
+				189 text Clean Juniper Networks
+				190 image harmless
+				191 text Clean Kaspersky
+				192 image harmless
+				193 text Clean LevelBlue
+				194 image harmless
+				195 text Clean Lionic
+				196 image harmless
+				197 text Clean Malwared
+				198 image harmless
+				199 text Clean MalwarePatrol
+				200 image harmless
+				201 text Clean OpenPhish
+				202 image harmless
+				203 text Clean Phishing Database
+				204 image harmless
+				205 text Clean Phishtank
+				206 image harmless
+				207 text Clean PREBYTES
+				208 image harmless
+				209 text Clean Quick Heal
+				210 image harmless
+				211 text Clean Quttera
+				212 image harmless
+				213 text Clean Rising
+				214 image harmless
+				215 text Clean Sangfor
+				216 image harmless
+				217 text Clean Scantitan
+				218 image harmless
+				219 text Clean SCUMWARE.org
+				220 image harmless
+				221 text Clean Seclookup
+				222 image harmless
+				223 text Clean Sophos
+				224 image harmless
+				225 text Clean StopForumSpam
+				226 image harmless
+				227 text Clean Sucuri SiteCheck
+				228 image harmless
+				229 text Clean ThreatHive
+				230 image harmless
+				231 text Clean URLhaus
+				232 image harmless
+				233 text Clean Viettel Threat Intelligence
+				234 image harmless
+				235 text Clean VIPRE
+				236 image harmless
+				237 text Clean ViriBack
+				238 image harmless
+				239 text Clean VX Vault
+				240 image harmless
+				241 text Clean Webroot
+				242 image harmless
+				243 text Clean Xcitium Verdict Cloud
+				244 image harmless
+				245 text Clean Yandex Safebrowsing
+				246 image harmless
+				247 text Clean ZeroCERT
+				248 image harmless
+				249 text Clean 0xSI_f33d
+				250 image undetected
+				251 text Unrated alphaMountain.ai
+				252 image undetected
+				253 text Unrated AlphaSOC
+				254 image undetected
+				255 text Unrated ArcSight Threat Intelligence
+				256 image undetected
+				257 text Unrated AutoShun
+				258 image undetected
+				259 text Unrated Bfore.Ai PreCrime
+				260 image undetected
+				261 text Unrated Bkav
+				262 image undetected
+				263 text Unrated Criminal IP
+				264 image undetected
+				265 text Unrated CSIS Security Group
+				266 image undetected
+				267 text Unrated Cyan
+				268 image undetected
+				269 text Unrated DNS8
+				270 image undetected
+				271 text Unrated Ermes
+				272 image undetected
+				273 text Unrated Fortra
+				274 image undetected
+				275 text Unrated GCP Abuse Intelligence
+				276 image undetected
+				277 text Unrated GreyNoise
+				278 image undetected
+				279 text Unrated Gridinsoft
+				280 image undetected
+				281 text Unrated Guardpot
+				282 image undetected
+				283 text Unrated Hunt.io Intelligence
+				284 image undetected
+				285 text Unrated K7AntiVirus
+				286 image undetected
+				287 text Unrated Lumu
+				288 image undetected
+				289 text Unrated MalwareURL
+				290 image undetected
+				291 text Unrated Mimecast
+				292 image undetected
+				293 text Unrated Netcraft
+				294 image undetected
+				295 text Unrated Orcapot
+				296 image undetected
+				297 text Unrated PhishFort
+				298 image undetected
+				299 text Unrated PrecisionSec
+				300 image undetected
+				301 text Unrated SafeToOpen
+				302 image undetected
+				303 text Unrated Sansec eComscan
+				304 image undetected
+				305 text Unrated Snort IP sample list
+				306 image undetected
+				307 text Unrated SOCRadar
+				308 image undetected
+				309 text Unrated Synthient
+				310 image undetected
+				311 text Unrated URLQuery
+				312 image undetected
+				313 text Unrated ZeroFox
+				314 image undetected
+				315 text Unrated
+		25 container main-footer
+			26 container
+				27 heading Наш продукт, Value: 2
+					28 link Description: Наш продукт, Value: docs.virustotal.com/docs/how-it-works, ID: virustotal-virustotal-footer
+				29 content list
+					30 link Description: VirusTotal AI, Value: ai.virustotal.com/, ID: ai-virustotal-footer
+					31 link Description: Свяжитесь с нами, Value: virustotal.com/gui/contact-us, ID: contact-us-virustotal-footer
+					32 link Description: Получить поддержку, Value: virustotal.com/gui/contact-us/technical-support, ID: get-support-virustotal-footer
+					33 link Description: Как это работает, Value: docs.virustotal.com/docs/how-it-works, ID: how-it-works-virustotal-footer
+					34 container
+						35 link Description: Условия использования, Value: cloud.google.com/terms, ID: tos-virustotal-footer
+						36 text  | 
+						37 link Description: Политика конфиденциальности, Value: cloud.google.com/terms/secops/privacy-notice, ID: privacy-policy-virustotal-footer
+					38 container
+						39 link Description: Блог, Value: blog.virustotal.com/, ID: blog-virustotal-footer
+						40 text  | 
+						41 link Description: Релизы, Value: releases.virustotal.com/, ID: releases-virustotal-footer
+			42 container
+				43 heading Сообщество, Value: 2
+					44 link Description: Сообщество, Value: docs.virustotal.com/docs/community, ID: community-community-footer
+				45 content list
+					46 link Description: Присоединиться к сообществу, Value: virustotal.com/gui/join-us, ID: join-community-community-footer
+					47 link Description: Голосуйте и оставляйте комментарии, Value: docs.virustotal.com/docs/comments, ID: vote-and-comment-community-footer
+					48 link Description: Авторы, Value: docs.virustotal.com/docs/contributors, ID: contributors-community-footer
+					49 link Description: Лучшие пользователи, Value: virustotal.com/gui/top-users, ID: top-users-community-footer
+					50 link Description: Обсуждения сообщества, Value: virustotal.com/gui/community-buzz, ID: community-buzz-community-footer
+			51 container
+				52 heading Инструменты, Value: 2
+					53 link Description: Инструменты, Value: docs.virustotal.com/docs/tools-overview, ID: tools-tools-footer
+				54 content list
+					55 link Description: API-скрипты, Value: docs.virustotal.com/docs/api-scripts-and-client-libraries, ID: api-scripts-tools-footer
+					56 link Description: ЯРА, Value: docs.virustotal.com/docs/whats-vthunting, ID: yara-tools-footer
+					57 link Description: Настольные приложения, Value: docs.virustotal.com/docs/desktop-apps, ID: desktop-apps-tools-footer
+					58 link Description: Расширения для браузера, Value: docs.virustotal.com/docs/browser-extensions, ID: browser-extensions-tools-footer
+					59 link Description: Мобильное приложение, Value: docs.virustotal.com/docs/mobile-apps, ID: mobile-app-tools-footer
+			60 container
+				61 heading Премиум-услуги, Value: 2
+					62 link Description: Премиум-услуги, Value: virustotal.com/gui/services-overview, ID: premium-services-premium-footer
+				63 content list
+					64 link Description: Получить демоверсию, Value: virustotal.com/gui/contact-us/premium-services, ID: get-a-demo-premium-footer
+					65 link Description: Интеллект, Value: virustotal.com/gui/intelligence-overview, ID: intelligence-premium-footer
+					66 link Description: Охота, Value: virustotal.com/gui/hunting-overview, ID: hunting-premium-footer
+					67 link Description: График, Value: virustotal.com/gui/graph-overview, ID: graph-premium-footer
+					68 container
+						69 link Description: API , Value: docs.virustotal.com/reference/overview, ID: api-premium-footer
+						70 link Description: v3, Value: docs.virustotal.com/reference/overview, ID: v3-premium-footer
+						71 text  | 
+						72 link Description: v2, Value: docs.virustotal.com/v2.0/reference/getting-started, ID: v2-premium-footer
+			73 container
+				74 heading Документация, Value: 2
+					75 link Description: Документация, Value: docs.virustotal.com/docs/, ID: documentation-documentation-free-footer
+				76 content list
+					77 link Description: Поиск, Value: docs.virustotal.com/docs/searching, ID: searching-documentation-free-footer
+					78 link Description: Отчеты, Value: docs.virustotal.com/docs/results-reports, ID: reports-documentation-free-footer
+					79 container
+						80 link Description: API , Value: docs.virustotal.com/reference/overview, ID: api-documentation-free-footer
+						81 link Description: v3, Value: docs.virustotal.com/reference/overview, ID: v3-documentation-free-footer
+						82 text  | 
+						83 link Description: v2, Value: docs.virustotal.com/v2.0/reference/getting-started, ID: v2-documentation-free-footer
+					84 link Description: Варианты использования, Value: virustotal.com/getstarted/, ID: use-cases-documentation-free-footer
+
+The focused UI element is 1 AXWebArea VirusTotal - URL, URL: virustotal.com/gui/url/abb5ddea57c82ce1a6637499144e2496e04e8f356a0fe0e011d69a3ee8f5c776

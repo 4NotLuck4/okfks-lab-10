@@ -1,0 +1,307 @@
+Browser tab: 612933605, Title: "VirusTotal — Файл — 275a021bbfb6489e54d471899f7db9d1663fc695ec2fe2a2c4538aabf651fd0f", URL: "https://www.virustotal.com/gui/file/275a021bbfb6489e54d471899f7db9d1663fc695ec2fe2a2c4538aabf651fd0f".
+1 AXWebArea VirusTotal — Файл — 275a021bbfb6489e54d471899f7db9d1663fc695ec2fe2a2c4538aabf651fd0f, URL: virustotal.com/gui/file/275a021bbfb6489e54d471899f7db9d1663fc695ec2fe2a2c4538aabf651fd0f
+	2 container
+		3 button (collapsed) Description: Открытый бот-помощник, Secondary Actions: Expand
+			4 image
+			5 image
+	6 container view-container
+		7 container
+			8 link Description: Закрыть сообщение, Value: virustotal.com/gui/#
+			9 container
+				10 link Description: Главная, Value: virustotal.com/gui/home
+				11 container
+					12 button Поиск
+						13 image
+					14 text field (settable) Value: 275a021bbfb6489e54d471899f7db9d1663fc695ec2fe2a2c4538aabf651fd0f, ID: searchInput
+				15 button Загрузить файл
+					16 image
+				17 button (collapsed) Description: Уведомления, Secondary Actions: Expand
+					18 image
+					19 text Непрочитанные уведомления
+				20 button Связаться со службой поддержки
+					21 image
+				22 link Description: Войти, Value: virustotal.com/sign-in
+				23 link Description: Зарегистрироваться, Value: virustotal.com/gui/join-us
+		24 container
+			25 text 65
+			26 container
+				27 text /  67
+			28 image chart
+			29 text Рейтинг сообщества 3800
+			30 button Проголосуйте за
+				31 image
+			32 button Проголосовать против
+				33 image
+			294 text Файл распространяется компанией OffSec Services Limited.
+			34 button Переанализировать, ID: reanalize
+				295 text Переанализировать
+			35 container main
+				36 button (collapsed) Аналогичный, Secondary Actions: Expand
+					296 text Аналогичный
+			37 container main
+				38 button (collapsed) Подробнее, Secondary Actions: Expand
+					297 text Подробнее
+			39 text 275a021bbfb6489e54d471899f7db9d1663fc695ec2fe2a2c4538aabf651fd0f
+			40 text eicar.com-24038
+			41 text Размер
+			42 text 68 Б
+			43 text Дата последнего анализа
+			44 container Ср, 18 ноября 2026, 11:26:33 GMT+0300 (Москва, стандартное время)
+				45 text 4 минуты назад
+			46 link Description: PowerShell, Value: virustotal.com/gui/search?query=entity%3Afile%20tag%3Apowershell
+			47 link Description: долгий сон, Value: virustotal.com/gui/search?query=entity%3Afile%20tag%3Along-sleeps
+			48 link Description: detect-debug-environment, Value: virustotal.com/gui/search?query=entity%3Afile%20tag%3Adetect-debug-environment
+			49 link Description: via-tor, Value: virustotal.com/gui/search?query=entity%3Afile%20tag%3Avia-tor
+			50 link Description: вложение, Value: virustotal.com/gui/search?query=entity%3Afile%20tag%3Aattachment
+			51 link Description: idle, Value: virustotal.com/gui/search?query=entity%3Afile%20tag%3Aidle
+			52 link Description: известный дистрибьютор, Value: virustotal.com/gui/search?query=entity%3Afile%20tag%3Aknown-distributor
+			53 link Description: прямой доступ к тактовой частоте процессора, Value: virustotal.com/gui/search?query=entity%3Afile%20tag%3Adirect-cpu-clock-access
+			54 tab group
+				55 tab (selected, settable, boolean) ОБНАРУЖЕНИЕ, ID: report-tab-detection, Value: 1
+ОБНАРУЖЕНИЕ
+				56 tab (selectable, settable, boolean) ПОДРОБНОСТИ, ID: report-tab-details, Value: 0
+ПОДРОБНОСТИ
+				57 tab (selectable, settable, boolean) СВЯЗИ, ID: report-tab-relations, Value: 0
+СВЯЗИ
+				58 tab (selectable, settable, boolean) ПОВЕДЕНИЕ, ID: report-tab-behavior, Value: 0
+ПОВЕДЕНИЕ
+				59 tab (selectable, settable, boolean) СООБЩЕСТВО 30 +, ID: report-tab-community, Value: 0
+СООБЩЕСТВО
+30 +
+			60 link Description: Присоединяйтесь к нашему сообществу, Value: virustotal.com/gui/join-us
+			61 text  и получите доступ к дополнительной информации от сообщества и результатам краудсорсинговых проверок, а также ключ API для 
+			62 link Description: автоматизации проверок., Value: docs.virustotal.com/reference/overview
+			63 container
+				64 heading Анализ кода, Value: 6
+					65 image
+					66 text Анализ кода
+				67 container
+					298 text EICAR — это тестовая строка, используемая для обнаружения и проверки антивирусного программного обеспечения. Это своего рода «имитация вируса», которая запускает работу антивирусного движка, демонстрируя его способность выявлять и нейтрализовать угрозы.
+					299 text Вот что важно:
+					300 text это НЕ настоящий вирус: EICAR безвреден и не может заразить ваш компьютер.
+					301 text Это стандартизированный тест: почти все антивирусные программы разработаны таким образом, чтобы распознавать EICAR как потенциальную угрозу, гарантируя тем самым свою корректную работу.
+				72 button Показать больше
+			73 text Популярная метка угрозы
+			74 link Description: virus.eicar/test, Value: virustotal.com/gui/search?query=engines%3Avirus%20AND%20engines%3Atrojan%20AND%20engines%3Aeicar%20AND%20engines%3Atest%20AND%20engines%3Afile
+			75 text Категории угроз
+			76 link Description: вирус, Value: virustotal.com/gui/search?query=engines%3Avirus
+			77 link Description: троян, Value: virustotal.com/gui/search?query=engines%3Atrojan
+			78 text Семейные метки
+			79 link Description: eicar, Value: virustotal.com/gui/search?query=engines%3Aeicar
+			80 link Description: тест, Value: virustotal.com/gui/search?query=engines%3Atest
+			81 link Description: файл, Value: virustotal.com/gui/search?query=engines%3Afile
+			82 container
+				302 text Анализ поставщиков решений в области безопасности
+				83 button Аналитическая информация от поставщиков решений в области безопасности
+				84 link Description: Хотите автоматизировать проверки?, Value: docs.virustotal.com/reference/overview
+				85 text AhnLab-V3
+				86 image вредоносный
+				87 text Virus/EICAR_Test_File Alibaba
+				88 image вредоносный
+				89 text Вирус:Win32/EICAR.A AliCloud
+				90 image вредоносный
+				91 text Engtest:Multi/Eicar ALYac
+				92 image вредоносный
+				93 text Misc.Eicar-Test-File Antiy-AVL
+				94 image вредоносный
+				95 text TestFile/Win32.EICAR Arcabit
+				96 image вредоносный
+				97 text EICAR-Test-File (не вирус) Аваст
+				98 image вредоносный
+				99 text Тест EICAR - НЕ вирус!!! AVG
+				100 image вредоносный
+				101 text Тест EICAR - НЕ вирус!!! Avira (без облака)
+				102 image вредоносный
+				103 text Подпись-теста Eicar BitDefender
+				104 image вредоносный
+				105 text EICAR-Test-File (не вирус) Бкав Про
+				106 image вредоносный
+				107 text W32.EicarTest.Trojan ClamAV
+				108 image вредоносный
+				109 text Подпись-теста Eicar CMC
+				110 image вредоносный
+				111 text Eicar.test.file CTX
+				112 image вредоносный
+				113 text Unknown.virus.eicar Cynet
+				114 image вредоносный
+				115 text Вредоносный (оценка: 99) DrWeb
+				116 image вредоносный
+				117 text Тестовый файл EICAR (НЕ вирус!) Эластичный
+				118 image вредоносный
+				119 text Эйкар Emsisoft
+				120 image вредоносный
+				121 text Тестовый файл EICAR (A) eScan
+				122 image вредоносный
+				123 text EICAR-Test-File ESET-NOD32
+				124 image вредоносный
+				125 text Тестовый файл Eicar Fortinet
+				126 image вредоносный
+				127 text EICAR_TEST_FILE GData
+				128 image вредоносный
+				129 text EICAR_TEST_FILE Google
+				130 image вредоносный
+				131 text Обнаружено Gridinsoft (без облачных сервисов)
+				132 image вредоносный
+				133 text Trojan.U.EICAR_Test_File.dd Хуоронг
+				134 image вредоносный
+				135 text TEST/AVEngTestFile!EICAR Икарус
+				136 image вредоносный
+				137 text EICAR-Test-File Цзянминь
+				138 image вредоносный
+				139 text EICAR-Test-File K7AntiVirus
+				140 image вредоносный
+				141 text EICAR_Test_File K7GW
+				142 image вредоносный
+				143 text EICAR_Test_File Касперский
+				144 image вредоносный
+				145 text EICAR-Test-File Kingsoft
+				146 image вредоносный
+				147 text Test.eicar.aa Lionic
+				148 image вредоносный
+				149 text Test.File.EICAR.y Malwarebytes
+				150 image вредоносный
+				151 text EICAR-AV-Test MaxSecure
+				152 image вредоносный
+				153 text VIRUS.EICAR.TEST Сканер McAfee
+				154 image вредоносный
+				155 text WPS!EICAR Microsoft
+				156 image вредоносный
+				157 text Вирус:DOS/EICAR_Test_File Нано-антивирус
+				158 image вредоносный
+				159 text Marker.Dos.EICAR-Test-File.dyb Панда
+				160 image вредоносный
+				161 text EICAR-AV-TEST-FILE QuickHeal
+				162 image вредоносный
+				163 text EICAR.TestFile Восходящий
+				164 image вредоносный
+				165 text Virus.EICARTestFile!1.103DB (CLASSIC) Sangfor Engine Zero
+				166 image вредоносный
+				167 text EICAR-Test-File (не вирус) SecureAge
+				168 image вредоносный
+				169 text Тестовый файл антивируса EICAR SentinelOne (статическое машинное обучение)
+				170 image вредоносный
+				171 text Статический ИИ - Злонамеренный COM Skyhigh (SWG)
+				172 image вредоносный
+				173 text Тестовый файл EICAR Sophos
+				174 image вредоносный
+				175 text EICAR-AV-Test SUPERAntiSpyware
+				176 image вредоносный
+				177 text NotAThreat.EICAR[TestFile] Symantec
+				178 image вредоносный
+				179 text Тестовая строка EICAR Symantec Mobile Insight
+				180 image вредоносный
+				181 text Тестовая строка ALG:EICAR ТАХИОН
+				182 image вредоносный
+				183 text EICAR-Test-File Tencent
+				184 image вредоносный
+				185 text EICAR.TEST.NOT-A-VIRUS Trellix ENS
+				186 image вредоносный
+				187 text Тестовый файл EICAR TrendMicro
+				188 image вредоносный
+				189 text Eicar_test_file TrendMicro-HouseCall
+				190 image вредоносный
+				191 text Eicar_test_file Varist
+				192 image вредоносный
+				193 text EICAR_Test_File VBA32
+				194 image вредоносный
+				195 text EICAR-Test-File VIPRE
+				196 image вредоносный
+				197 text EICAR-Test-File (не вирус) VirIT
+				198 image вредоносный
+				199 text EICAR-Test-File ВиРобот
+				200 image вредоносный
+				201 text Тест EICAR Webroot
+				202 image вредоносный
+				203 text W32.Eicar.Testvirus.Gen WithSecure
+				204 image вредоносный
+				205 text EICAR_Test_File Xcitium
+				206 image вредоносный
+				207 text Malware@#2975xfk8s2pq1 Яндекс
+				208 image вредоносный
+				209 text EICAR_test_file Зилля
+				210 image вредоносный
+				211 text EICAR.TestFile ZoneAlarm от Check Point
+				212 image вредоносный
+				213 text EICAR-AV-Test Зонер
+				214 image вредоносный
+				215 text EICAR.Test.File-NoVirus.250 Acronis (Static ML)
+				216 image необнаруженный
+				217 text Необнаруженный CrowdStrike Falcon
+				218 image необнаруженный
+				219 text Необнаруженный Арктический волк
+				220 image type-unsupported
+				221 text Не удалось обработать файл такого типа. BitDefenderFalx
+				222 image type-unsupported
+				223 text Не удалось обработать файл такого типа. DeepInstinct
+				224 image type-unsupported
+				225 text Не удалось обработать файл такого типа. Palo Alto Networks
+				226 image type-unsupported
+				227 text Не удалось обработать файл такого типа. ТЕГТРИС
+				228 image type-unsupported
+				229 text Не удалось обработать файл такого типа. Трапмин
+				230 image type-unsupported
+				231 text Не удалось обработать файл такого типа. Trustlook
+				232 image type-unsupported
+				233 text Не удалось обработать файл такого типа.
+		234 container main-footer
+			235 container
+				236 heading Наш продукт, Value: 2
+					237 link Description: Наш продукт, Value: docs.virustotal.com/docs/how-it-works, ID: virustotal-virustotal-footer
+				238 content list
+					239 link Description: VirusTotal AI, Value: ai.virustotal.com/, ID: ai-virustotal-footer
+					240 link Description: Свяжитесь с нами, Value: virustotal.com/gui/contact-us, ID: contact-us-virustotal-footer
+					241 link Description: Получить поддержку, Value: virustotal.com/gui/contact-us/technical-support, ID: get-support-virustotal-footer
+					242 link Description: Как это работает, Value: docs.virustotal.com/docs/how-it-works, ID: how-it-works-virustotal-footer
+					243 container
+						244 link Description: Условия использования, Value: cloud.google.com/terms, ID: tos-virustotal-footer
+						245 text  | 
+						246 link Description: Политика конфиденциальности, Value: cloud.google.com/terms/secops/privacy-notice, ID: privacy-policy-virustotal-footer
+					247 container
+						248 link Description: Блог, Value: blog.virustotal.com/, ID: blog-virustotal-footer
+						249 text  | 
+						250 link Description: Релизы, Value: releases.virustotal.com/, ID: releases-virustotal-footer
+			251 container
+				252 heading Сообщество, Value: 2
+					253 link Description: Сообщество, Value: docs.virustotal.com/docs/community, ID: community-community-footer
+				254 content list
+					255 link Description: Присоединиться к сообществу, Value: virustotal.com/gui/join-us, ID: join-community-community-footer
+					256 link Description: Голосуйте и оставляйте комментарии, Value: docs.virustotal.com/docs/comments, ID: vote-and-comment-community-footer
+					257 link Description: Авторы, Value: docs.virustotal.com/docs/contributors, ID: contributors-community-footer
+					258 link Description: Лучшие пользователи, Value: virustotal.com/gui/top-users, ID: top-users-community-footer
+					259 link Description: Обсуждения сообщества, Value: virustotal.com/gui/community-buzz, ID: community-buzz-community-footer
+			260 container
+				261 heading Инструменты, Value: 2
+					262 link Description: Инструменты, Value: docs.virustotal.com/docs/tools-overview, ID: tools-tools-footer
+				263 content list
+					264 link Description: API-скрипты, Value: docs.virustotal.com/docs/api-scripts-and-client-libraries, ID: api-scripts-tools-footer
+					265 link Description: ЯРА, Value: docs.virustotal.com/docs/whats-vthunting, ID: yara-tools-footer
+					266 link Description: Настольные приложения, Value: docs.virustotal.com/docs/desktop-apps, ID: desktop-apps-tools-footer
+					267 link Description: Расширения для браузера, Value: docs.virustotal.com/docs/browser-extensions, ID: browser-extensions-tools-footer
+					268 link Description: Мобильное приложение, Value: docs.virustotal.com/docs/mobile-apps, ID: mobile-app-tools-footer
+			269 container
+				270 heading Премиум-услуги, Value: 2
+					271 link Description: Премиум-услуги, Value: virustotal.com/gui/services-overview, ID: premium-services-premium-footer
+				272 content list
+					273 link Description: Получить демоверсию, Value: virustotal.com/gui/contact-us/premium-services, ID: get-a-demo-premium-footer
+					274 link Description: Интеллект, Value: virustotal.com/gui/intelligence-overview, ID: intelligence-premium-footer
+					275 link Description: Охота, Value: virustotal.com/gui/hunting-overview, ID: hunting-premium-footer
+					276 link Description: График, Value: virustotal.com/gui/graph-overview, ID: graph-premium-footer
+					277 container
+						278 link Description: API , Value: docs.virustotal.com/reference/overview, ID: api-premium-footer
+						279 link Description: v3, Value: docs.virustotal.com/reference/overview, ID: v3-premium-footer
+						280 text  | 
+						281 link Description: v2, Value: docs.virustotal.com/v2.0/reference/getting-started, ID: v2-premium-footer
+			282 container
+				283 heading Документация, Value: 2
+					284 link Description: Документация, Value: docs.virustotal.com/docs/, ID: documentation-documentation-free-footer
+				285 content list
+					286 link Description: Поиск, Value: docs.virustotal.com/docs/searching, ID: searching-documentation-free-footer
+					287 link Description: Отчеты, Value: docs.virustotal.com/docs/results-reports, ID: reports-documentation-free-footer
+					288 container
+						289 link Description: API , Value: docs.virustotal.com/reference/overview, ID: api-documentation-free-footer
+						290 link Description: v3, Value: docs.virustotal.com/reference/overview, ID: v3-documentation-free-footer
+						291 text  | 
+						292 link Description: v2, Value: docs.virustotal.com/v2.0/reference/getting-started, ID: v2-documentation-free-footer
+					293 link Description: Варианты использования, Value: virustotal.com/getstarted/, ID: use-cases-documentation-free-footer
+
+The focused UI element is 1 AXWebArea VirusTotal — Файл — 275a021bbfb6489e54d471899f7db9d1663fc695ec2fe2a2c4538aabf651fd0f, URL: virustotal.com/gui/file/275a021bbfb6489e54d471899f7db9d1663fc695ec2fe2a2c4538aabf651fd0f

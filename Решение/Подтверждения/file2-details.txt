@@ -1,0 +1,49 @@
+Browser tab: 612933605, Title: "VirusTotal — Файл — 275a021bbfb6489e54d471899f7db9d1663fc695ec2fe2a2c4538aabf651fd0f", URL: "https://www.virustotal.com/gui/file/275a021bbfb6489e54d471899f7db9d1663fc695ec2fe2a2c4538aabf651fd0f/details".
+The following is a diff from the previous accessibility tree with ~ and + representing changed and added elements, respectively. Removed elements are summarized by ID range.
+Removed element IDs: 63-67, 72-233, 298-302
+~1 AXWebArea VirusTotal — Файл — 275a021bbfb6489e54d471899f7db9d1663fc695ec2fe2a2c4538aabf651fd0f, URL: virustotal.com/gui/file/275a021bbfb6489e54d471899f7db9d1663fc695ec2fe2a2c4538aabf651fd0f/details
+~				55 tab (selectable, settable, boolean) ОБНАРУЖЕНИЕ, ID: report-tab-detection, Value: 0
+ОБНАРУЖЕНИЕ
+~				56 tab (selected, settable, boolean) ПОДРОБНОСТИ, Value: 1, ID: report-tab-details
++					298 text ПОДРОБНОСТИ
++			299 container
++				300 text Основные свойства
++				301 button Description: Дополнительная информация, ID: info
++			302 container
++				303 text MD5 44d88612fea8a8f36de82e1278abb02f SHA-1 3395856ce81f2b7382dee72602f798b642f14140 SHA-256 275a021bbfb6489e54d471899f7db9d1663fc695ec2fe2a2c4538aabf651fd0f SSDEEP 3:a+JraNvsgzsVqSwHq9:tJuOgzsko TLSH T141A022003B0EEE2BA20B00200032E8B00808020E2CE00A3820A020B8C83308803EC228 Тип файла PowerShell
++				304 container
++					305 text источник PowerShell ps ps1
++				306 text Магия Файлы теста вируса EICAR TrID
++				307 link Description: Похоже, файл представляет собой обычный текст/ASCII (0%)., Value: virustotal.com/gui/
++				308 text Магика POWERSHELL Размер файла 68 Б (68 байт)
++			309 container
++				310 text История
++				311 button Description: Дополнительная информация, ID: info
++			312 container
++				313 text Впервые замечен в дикой природе 2012-06-14 17:16:14 UTC Первая отправка 2006-05-22 12:42:02 UTC Последняя отправка 2026-11-18 08:26:33 UTC Последний анализ 2026-11-18 08:26:33 UTC
++			314 container
++				315 text Имена
++				316 button Description: Дополнительная информация, ID: info
++			317 container
++				318 content list
++					319 text eicar.com-24038
++					320 text Тестовый файл.txt
++					321 text eicar.com-19672
++					322 text eicar.com
++					323 text eicar.com-13997
++					324 text eicar.com-3838
++					325 text test virus.txt
++					326 text eicar.com-47779
++					327 text eicar.com-41375
++					328 text eicar.com-34986
++				329 button (collapsed) Показать еще 88, Secondary Actions: Expand
++					330 image
++					331 text Показать еще 88
++			332 container
++				333 text Saferpickle
++				334 button Description: Дополнительная информация, ID: info
++			335 text Классификация
++			336 text неизвестно
++			337 text Обоснование
++			338 text Не файл с солеными огурцами
+The focused UI element is 56 tab (selected, settable, boolean) ПОДРОБНОСТИ, Value: 1, ID: report-tab-details

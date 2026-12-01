@@ -1,0 +1,148 @@
+Browser tab: 612933605, Title: "VirusTotal — Файл — 0fc83e059237b6abe43e4c839ea73c265d9eba6be0a816cdc8a189bae60f9d1b", URL: "https://www.virustotal.com/gui/file/0fc83e059237b6abe43e4c839ea73c265d9eba6be0a816cdc8a189bae60f9d1b/details".
+0 AXWebArea VirusTotal — Файл — 0fc83e059237b6abe43e4c839ea73c265d9eba6be0a816cdc8a189bae60f9d1b, URL: virustotal.com/gui/file/0fc83e059237b6abe43e4c839ea73c265d9eba6be0a816cdc8a189bae60f9d1b/details
+	1 container
+		2 button (collapsed) Description: Открытый бот-помощник, Secondary Actions: Expand
+			3 image
+			4 image
+	5 container view-container
+		6 container
+			7 link Description: Закрыть сообщение, Value: virustotal.com/gui/#
+			8 container
+				9 link Description: Главная, Value: virustotal.com/gui/home
+				10 container
+					11 button Поиск
+						12 image
+					13 text field (settable) Value: 0fc83e059237b6abe43e4c839ea73c265d9eba6be0a816cdc8a189bae60f9d1b, ID: searchInput
+				14 button Загрузить файл
+					15 image
+				16 button (collapsed) Description: Уведомления, Secondary Actions: Expand
+					17 image
+					18 text Непрочитанные уведомления
+				19 button Связаться со службой поддержки
+					20 image
+				21 link Description: Войти, Value: virustotal.com/sign-in
+				22 link Description: Зарегистрироваться, Value: virustotal.com/gui/join-us
+		23 container
+			24 text 0
+			25 container
+				26 text /  62
+			27 image chart
+			28 text Рейтинг сообщества •
+			29 button Проголосуйте за
+				30 image
+			31 button Проголосовать против
+				32 image
+			33 text Ни один из поставщиков решений в области безопасности не пометил этот файл как вредоносный.
+			34 button Переанализировать, ID: reanalize
+				35 text Переанализировать
+			36 container main
+				37 button (collapsed) Аналогичный, Secondary Actions: Expand
+					38 text Аналогичный
+			39 container main
+				40 button (collapsed) Подробнее, Secondary Actions: Expand
+					41 text Подробнее
+			42 text 0fc83e059237b6abe43e4c839ea73c265d9eba6be0a816cdc8a189bae60f9d1b
+			43 text Discord.bat
+			44 text Размер
+			45 text 9,05 КБ
+			46 text Дата последнего анализа
+			47 container Пт, 28 ноября 2025 12:57:10 GMT+0300 (Москва, стандартное время)
+				48 text 11 месяцев назад
+			49 link Description: текст, Value: virustotal.com/gui/search?query=entity%3Afile%20tag%3Atext
+			50 link Description: idle, Value: virustotal.com/gui/search?query=entity%3Afile%20tag%3Aidle
+			51 tab group
+				52 tab (selectable, settable, boolean) ОБНАРУЖЕНИЕ, ID: report-tab-detection, Value: 0
+ОБНАРУЖЕНИЕ
+				53 tab (selected, settable, boolean) ПОДРОБНОСТИ, Value: 1, ID: report-tab-details
+					282 text ПОДРОБНОСТИ
+				54 tab (selectable, settable, boolean) СВЯЗИ, ID: report-tab-relations, Value: 0
+СВЯЗИ
+				55 tab (selectable, settable, boolean) ПОВЕДЕНИЕ, ID: report-tab-behavior, Value: 0
+ПОВЕДЕНИЕ
+				56 tab (selectable, settable, boolean) СООБЩЕСТВО, ID: report-tab-community, Value: 0
+СООБЩЕСТВО
+			57 link Description: Присоединяйтесь к нашему сообществу, Value: virustotal.com/gui/join-us
+			58 text  и получите доступ к дополнительной информации от сообщества и результатам краудсорсинговых проверок, а также ключ API для 
+			59 link Description: автоматизации проверок., Value: docs.virustotal.com/reference/overview
+			283 container
+				284 text Основные свойства
+				285 button Description: Дополнительная информация, ID: info
+			286 container
+				287 text MD5 1253105bdba3779485203fffbab6e9f0 SHA-1 a430fcb1eedea0cc2c1a0f318940be60cc9be14a SHA-256 0fc83e059237b6abe43e4c839ea73c265d9eba6be0a816cdc8a189bae60f9d1b SSDEEP 48:VLLKJKs5TNxghxuewyGGr0YzY/bLG7PPyjw7B9w1JmCwO5ITyum1memQapYpQk5J:cwhFi5Mhz2KVJh91u TLSH T15B124F322BF159D7B5690BEDA71E6F61CE34C2675A92D882C67BA0F0B5484CFA331443 Тип файла Текст
+				288 container
+					289 text текст Пакетная обработка
+				290 text Магия Текст ASCII TrID
+				291 link Description: Похоже, файл представляет собой обычный текст/ASCII (0%)., Value: virustotal.com/gui/
+				292 text Магика TXT Размер файла 9,05 КБ (9263 байта)
+			293 container
+				294 text История
+				295 button Description: Дополнительная информация, ID: info
+			296 container
+				297 text Первая отправка 2024-10-31 17:32:16 UTC Последняя отправка 2024-10-31 17:32:16 UTC Последний анализ 2025-11-28 09:57:10 UTC
+			298 container
+				299 text Имена
+				300 button Description: Дополнительная информация, ID: info
+			301 content list
+				302 text Discord.bat
+		222 container main-footer
+			223 container
+				224 heading Наш продукт, Value: 2
+					225 link Description: Наш продукт, Value: docs.virustotal.com/docs/how-it-works, ID: virustotal-virustotal-footer
+				226 content list
+					227 link Description: VirusTotal AI, Value: ai.virustotal.com/, ID: ai-virustotal-footer
+					228 link Description: Свяжитесь с нами, Value: virustotal.com/gui/contact-us, ID: contact-us-virustotal-footer
+					229 link Description: Получить поддержку, Value: virustotal.com/gui/contact-us/technical-support, ID: get-support-virustotal-footer
+					230 link Description: Как это работает, Value: docs.virustotal.com/docs/how-it-works, ID: how-it-works-virustotal-footer
+					231 container
+						232 link Description: Условия использования, Value: cloud.google.com/terms, ID: tos-virustotal-footer
+						233 text  | 
+						234 link Description: Политика конфиденциальности, Value: cloud.google.com/terms/secops/privacy-notice, ID: privacy-policy-virustotal-footer
+					235 container
+						236 link Description: Блог, Value: blog.virustotal.com/, ID: blog-virustotal-footer
+						237 text  | 
+						238 link Description: Релизы, Value: releases.virustotal.com/, ID: releases-virustotal-footer
+			239 container
+				240 heading Сообщество, Value: 2
+					241 link Description: Сообщество, Value: docs.virustotal.com/docs/community, ID: community-community-footer
+				242 content list
+					243 link Description: Присоединиться к сообществу, Value: virustotal.com/gui/join-us, ID: join-community-community-footer
+					244 link Description: Голосуйте и оставляйте комментарии, Value: docs.virustotal.com/docs/comments, ID: vote-and-comment-community-footer
+					245 link Description: Авторы, Value: docs.virustotal.com/docs/contributors, ID: contributors-community-footer
+					246 link Description: Лучшие пользователи, Value: virustotal.com/gui/top-users, ID: top-users-community-footer
+					247 link Description: Обсуждения сообщества, Value: virustotal.com/gui/community-buzz, ID: community-buzz-community-footer
+			248 container
+				249 heading Инструменты, Value: 2
+					250 link Description: Инструменты, Value: docs.virustotal.com/docs/tools-overview, ID: tools-tools-footer
+				251 content list
+					252 link Description: API-скрипты, Value: docs.virustotal.com/docs/api-scripts-and-client-libraries, ID: api-scripts-tools-footer
+					253 link Description: ЯРА, Value: docs.virustotal.com/docs/whats-vthunting, ID: yara-tools-footer
+					254 link Description: Настольные приложения, Value: docs.virustotal.com/docs/desktop-apps, ID: desktop-apps-tools-footer
+					255 link Description: Расширения для браузера, Value: docs.virustotal.com/docs/browser-extensions, ID: browser-extensions-tools-footer
+					256 link Description: Мобильное приложение, Value: docs.virustotal.com/docs/mobile-apps, ID: mobile-app-tools-footer
+			257 container
+				258 heading Премиум-услуги, Value: 2
+					259 link Description: Премиум-услуги, Value: virustotal.com/gui/services-overview, ID: premium-services-premium-footer
+				260 content list
+					261 link Description: Получить демоверсию, Value: virustotal.com/gui/contact-us/premium-services, ID: get-a-demo-premium-footer
+					262 link Description: Интеллект, Value: virustotal.com/gui/intelligence-overview, ID: intelligence-premium-footer
+					263 link Description: Охота, Value: virustotal.com/gui/hunting-overview, ID: hunting-premium-footer
+					264 link Description: График, Value: virustotal.com/gui/graph-overview, ID: graph-premium-footer
+					265 container
+						266 link Description: API , Value: docs.virustotal.com/reference/overview, ID: api-premium-footer
+						267 link Description: v3, Value: docs.virustotal.com/reference/overview, ID: v3-premium-footer
+						268 text  | 
+						269 link Description: v2, Value: docs.virustotal.com/v2.0/reference/getting-started, ID: v2-premium-footer
+			270 container
+				271 heading Документация, Value: 2
+					272 link Description: Документация, Value: docs.virustotal.com/docs/, ID: documentation-documentation-free-footer
+				273 content list
+					274 link Description: Поиск, Value: docs.virustotal.com/docs/searching, ID: searching-documentation-free-footer
+					275 link Description: Отчеты, Value: docs.virustotal.com/docs/results-reports, ID: reports-documentation-free-footer
+					276 container
+						277 link Description: API , Value: docs.virustotal.com/reference/overview, ID: api-documentation-free-footer
+						278 link Description: v3, Value: docs.virustotal.com/reference/overview, ID: v3-documentation-free-footer
+						279 text  | 
+						280 link Description: v2, Value: docs.virustotal.com/v2.0/reference/getting-started, ID: v2-documentation-free-footer
+					281 link Description: Варианты использования, Value: virustotal.com/getstarted/, ID: use-cases-documentation-free-footer
+
+The focused UI element is 53 tab (selected, settable, boolean) ПОДРОБНОСТИ, Value: 1, ID: report-tab-details
